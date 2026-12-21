@@ -1,11 +1,11 @@
 # ASEAN-10 Explainable Macroeconomic Forecasting
 
-Research dashboard for historical GDP growth and inflation forecasting, evaluation and explainability.
+Interactive research dashboard presenting verified archived GDP growth and inflation forecasting results, performance evaluation, temporal-representation sensitivity, IMF benchmarking and model explainability.
 
-Principal evaluation: 2010–2024.
+Principal evaluation period: 2010–2024.
 
-The release preserves verified research outputs and original fitted forecasting artefacts. Historical reproduction uses authenticated inputs and does not constitute prospective forecasting or model retraining.
+The dashboard does not execute forecasting models, generate new forecasts, retrain models or acquire real-time economic data.
 
-This runtime release is not the complete experimental archive. Development histories and unused upstream artefacts are retained separately in the original research workspace.
+The complete research environment and original fitted models are preserved separately.
 
 Run with `python -m streamlit run dashboard/app.py`.

@@ -103,7 +103,7 @@ def sidebar(d):
                                 args=(slug,),
                                 width="stretch",
                             )
-        st.markdown('<div class="nav-footer"><strong>Historical ASEAN-10</strong><span>Source observations: 1990–2024</span><span>Principal evaluation: 2010–2024</span><span>'+('Archive review' if d.archive else 'Local research evidence')+'</span></div>',unsafe_allow_html=True)
+        st.markdown('<div class="nav-footer"><strong>Historical ASEAN-10</strong><span>Source observations: 1990–2024</span><span>Principal evaluation: 2010–2024</span><span>'+('Archive review' if d.archive else 'Archived research evidence')+'</span></div>',unsafe_allow_html=True)
     return active
 
 def page_heading(page):

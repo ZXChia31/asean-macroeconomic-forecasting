@@ -129,24 +129,6 @@ class ResearchData:
         require(float(j.absolute_difference_pp.max())==m['max_absolute_difference_pp'],'Maximum difference mismatch')
         return m,t
     def _live_reason(self):
-        if self.archive or self.prep.is_file():
-            return 'Archive review only. Original fitted artefacts and inputs are not available through the export.'
-        try:
-            for rel,digest in self.manifest['implementation_files'].items():
-                if rel.endswith('.py'):require(sha(safe(self.root,rel))==digest,'Original preparation code differs: '+rel)
-            from importlib import metadata
-            for pkg,version in self.manifest['packages'].items():
-                require(metadata.version(pkg)==version,'Original environment required: '+pkg+'=='+version)
-            with Evidence(self.root) as e:
-                # Detect absent original upstream files without rehashing large tensors on every rerun.
-                from core.historical_inference import INPUTS
-                for rel in INPUTS.values():
-                    require(safe(self.root,rel).is_file(),'Original upstream file absent: '+rel)
-                for col in ('model_path','preprocessing_path'):
-                    for rel in self.learned_index[col].unique():
-                        require(safe(self.root,'outputs/principal_forecasts/'+rel).is_file(),'Original fitted file absent: '+rel)
-        except Exception as exc:
-            return str(exc)
-        return ''
+        return 'Archive-only research dashboard. Model execution is not supported.'
     def audit(self):
         with Evidence(self.source) as e:return audit_archived(e)
