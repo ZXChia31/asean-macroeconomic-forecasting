@@ -1,0 +1,172 @@
+{
+  "schema": "FYP2_COMPREHENSIVE_EXPLAINABILITY",
+  "implementation_revision": "v2_sample_linkage_vectorised_summaries",
+  "source_explanation_id": "0d649875791861d918bac838a8db0f86aa82d56464e2384429dd3c6a08227a8f",
+  "source_explanation_manifest_sha256": "72ec571812d634928861d2acd6d2fc635ba534cc506a9e2fcad1d0a944ecc61d",
+  "notebook_source_sha256": "1665ae344e37f145c451f4825f2e0da1bf7c55c0504d616e3283dc0f80afe0bc",
+  "principal_run_id": "944395d5da85a8021765e8e67e7f7ee3364b8db6896f02d329398ec0ba963657",
+  "evaluation_id": "4c82a08cddbb5e2efcf5269396f6debf37e5d7b227ced006263cb0ef32e234aa",
+  "policy": "reference_year_constrained_retrospective",
+  "principal_forecasts_modified": false,
+  "forecast_models_retrained": false,
+  "principal_model_reselection": false,
+  "geographies": {
+    "ASEAN-10": [
+      "BRN",
+      "KHM",
+      "IDN",
+      "LAO",
+      "MYS",
+      "MMR",
+      "PHL",
+      "SGP",
+      "THA",
+      "VNM"
+    ],
+    "High income": [
+      "BRN",
+      "SGP"
+    ],
+    "Upper middle income": [
+      "IDN",
+      "MYS",
+      "THA"
+    ],
+    "Lower middle income": [
+      "KHM",
+      "LAO",
+      "MMR",
+      "PHL",
+      "VNM"
+    ],
+    "BRN": [
+      "BRN"
+    ],
+    "KHM": [
+      "KHM"
+    ],
+    "IDN": [
+      "IDN"
+    ],
+    "LAO": [
+      "LAO"
+    ],
+    "MYS": [
+      "MYS"
+    ],
+    "MMR": [
+      "MMR"
+    ],
+    "PHL": [
+      "PHL"
+    ],
+    "SGP": [
+      "SGP"
+    ],
+    "THA": [
+      "THA"
+    ],
+    "VNM": [
+      "VNM"
+    ]
+  },
+  "income_classification": "fixed retrospective FY2026 thesis grouping",
+  "periods": {
+    "2010\u20132024": [
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "2010\u20132019": [
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019
+    ],
+    "2020\u20132022": [
+      2020,
+      2021,
+      2022
+    ],
+    "2023\u20132024": [
+      2023,
+      2024
+    ]
+  },
+  "donor_ranking_min_years": 3,
+  "rows": {
+    "fitted_feature_audit.csv": 8460,
+    "upstream_feature_registry_audit.csv": 292,
+    "fitted_feature_summary.csv": 564,
+    "shap_channel_local.csv": 28200,
+    "shap_channel_summary.csv": 10528,
+    "shap_category_summary.csv": 6720,
+    "ensemble_feature_provenance.csv": 15000,
+    "ridge_xgboost_branch_shap_local.csv": 84600,
+    "ridge_xgboost_branch_shap_summary.csv": 31584,
+    "donor_sensitivity_geographical.csv": 80640,
+    "baseline_local.csv": 600,
+    "baseline_geographical.csv": 224,
+    "attention_geographical.csv": 1344,
+    "ridge_geographical.csv": 1008,
+    "original_method_status.csv": 9,
+    "supplementary_method_status.csv": 6
+  },
+  "figures": {
+    "gdp_growth_regional_shap": "Ten highest regional channels by mean of representation-specific absolute net SHAP summaries among retained channels. Identical feature order; all 150 forecasts per candidate and representation, with screened positions contributing structural zero. Full rankings are in shap_channel_summary.csv.",
+    "gdp_growth_geographical_shap": "Five leading regional channels, 2010\u20132024. Income groups appear above the ten economies. Common colour scale, grey indicates not retained or unavailable. Group sizes differ; these are descriptive summaries, not tests of differences.",
+    "gdp_growth_donor_sensitivity": "Mean change in year-balanced RMSE across three donor repetitions. Common recipient support across eligible indicators and representations within each model; support differs between models. n is the number of observed country-year outcomes. N/A includes excluded or insufficient support. Not conventional PFI.",
+    "inflation_regional_shap": "Ten highest regional channels by mean of representation-specific absolute net SHAP summaries among retained channels. Identical feature order; all 150 forecasts per candidate and representation, with screened positions contributing structural zero. Full rankings are in shap_channel_summary.csv.",
+    "inflation_geographical_shap": "Five leading regional channels, 2010\u20132024. Income groups appear above the ten economies. Common colour scale, grey indicates not retained or unavailable. Group sizes differ; these are descriptive summaries, not tests of differences.",
+    "inflation_donor_sensitivity": "Mean change in year-balanced RMSE across three donor repetitions. Common recipient support across eligible indicators and representations within each model; support differs between models. n is the number of observed country-year outcomes. N/A includes excluded or insufficient support. Not conventional PFI."
+  },
+  "files": {
+    "attention_geographical.csv": "4abdd59de395eeaa6c3223444b25d832917f5e97cda185e66d05f381c7bdf031",
+    "baseline_geographical.csv": "05bd73667885a9338885016cf82488161baa3477aa64b9cdab3f820930520c6d",
+    "baseline_local.csv": "4688f34b1955b1dc2da19c12d9d0baf4fc69b50c04b5d5486a0c63178505c692",
+    "donor_sensitivity_geographical.csv": "1900a3390ca272ee10e02d7d576512c84e7b44e020dab89b9191f523b2458904",
+    "ensemble_feature_provenance.csv": "20ca4319d2102a3a336ab85f1e68741586d65ea9f561087af1026597916d5852",
+    "figure_captions.md": "8705681d2114016c7ffe292f89eebd3327442fd25787417798dadd621ee74263",
+    "fitted_feature_audit.csv": "742d7fc7a49d79ee686b59b16aee99c33f6b71a3b21522c786113f1b75f22eb4",
+    "fitted_feature_summary.csv": "536dd2932504ec0c46ab88c193a1a732a9bcb83cedb9f5c1cd21c26d0c0aa85e",
+    "gdp_growth_donor_sensitivity.pdf": "ef0bd5b35269e55f834358ea2513de5adcf95afd3d77a373d47fab33b8bc1946",
+    "gdp_growth_donor_sensitivity.png": "1ba181bb25e9228df6629ee940b0e474b9f328ce7e32af826d92f0fe0e145fcb",
+    "gdp_growth_geographical_shap.pdf": "512870e16399a0e4237683871499873d5c877efff6b466370f8315cb57fbbec2",
+    "gdp_growth_geographical_shap.png": "2e986ecc364058d8a02945b0832a3968fb7bb90e5093ab496433dc17c47b96bd",
+    "gdp_growth_regional_shap.pdf": "a2b692377b8263ef5906c81ffb4c0b81ee63a513cb8d1ac7c2b4a97f596c2c2f",
+    "gdp_growth_regional_shap.png": "63e3c8ff35ada751af91145755c10de31c10a2a50c61b47900ab064a70d0cab9",
+    "inflation_donor_sensitivity.pdf": "7332afd291d1c60872c594a70cda04f7472a4c17d3bff47d3993c7c48ec01b63",
+    "inflation_donor_sensitivity.png": "056ada00aa991bbcb6c8fb0e2d4ea654f2eb3279c9599df2895e557f273f0a0a",
+    "inflation_geographical_shap.pdf": "51d0736df64c706babb29d56b7d90a5beac248a55d78bb5c4e2aa460100d81b7",
+    "inflation_geographical_shap.png": "9df61af053fb04ed52a057ca9fec690a8161928ff12bef59e7a9fd5a0ed5ad8e",
+    "inflation_regional_shap.pdf": "945b92c921867077d48ed66c56df026baf955add44e1c0c2f387a0699230fa1b",
+    "inflation_regional_shap.png": "1ace76dd353b833b9ebaa6ea8750f9171b806f4ef1b0826095e4044954ed5870",
+    "original_method_status.csv": "b6621d6939e0a9021f152eeba8c0ae8a497cec281d5c77d8a33c1c1315e36944",
+    "ridge_geographical.csv": "711e4076a33f2ed87bd8cf0171fce00be12888c292e28c28db1c12099ec8c09c",
+    "ridge_xgboost_branch_shap_local.csv": "a5c4c04beafcf6a3f211137efe2bd7c3eee8ae7ee22259082c033336c9e4a7a1",
+    "ridge_xgboost_branch_shap_summary.csv": "1235a292a27dd66c22507f0a89212824beea48769637e331362f8dfbc0723923",
+    "shap_category_summary.csv": "3f910ffc9d0c8abdadf7f364b973213b75e77569378f3cf6bb0c8045689e6868",
+    "shap_channel_local.csv": "221b9e4e22aec7a12651d7e7e038454af4061e10709dd7ce33d094908f896b6e",
+    "shap_channel_summary.csv": "9f566b0a9be3a12c6f10d8039cf4a78e86230ad80d44bad5f6af39337af55640",
+    "supplementary_method_status.csv": "4b9512930477067bbac5702241e9599b2b3224d50a77fbd65b1fa6046a2f7086",
+    "upstream_feature_registry_audit.csv": "fd81429d1add6df9ba21cf1a2c0bd0e617eaac70a1f6c4e2d57fdafc720c3db5"
+  }
+}

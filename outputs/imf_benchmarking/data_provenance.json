@@ -1,0 +1,510 @@
+{
+  "schema": "FYP2_IMF_BENCHMARK",
+  "benchmark_id": "644af04869c9248383e8426155e5595a9e2eb4986f5351f26a1d51a743ffdc0b",
+  "revision": "historical_imf_benchmark_v3_reviewed_archive",
+  "source_sha256": "f59d1d3ddef0153cf0e21efeabcce62f6109059ae968c7928761a90cab50fce7",
+  "principal_run_id": "944395d5da85a8021765e8e67e7f7ee3364b8db6896f02d329398ec0ba963657",
+  "evaluation_id": "4c82a08cddbb5e2efcf5269396f6debf37e5d7b227ced006263cb0ef32e234aa",
+  "diagnostic_id": "d5e73dc2bdcd772c229ec5508484a41574bef9a3dfc93256213b93f4bd0ea552",
+  "notebook_source_sha256": "d65fb7bd84785afc0b25661bb9c88f35613c5f2917d1e084e36965846a927d29",
+  "protocol_sha256": "f1716d38c854a1c40165aef8c55619aef44fe14af78bd55031053b997ca804d8",
+  "inputs": {
+    "outputs/principal_forecasts/data_provenance.json": "802381abf2888d307ac2ba72674f207ac755c4b78a2354b483b111bb06ac7d54",
+    "outputs/principal_evaluation/data_provenance.json": "5ecba49e4c26fd8060bd3de485686785ac3c5f85c15fe614a6a98809a3c7d0d8",
+    "outputs/temporal_reconstruction_diagnostic/data_provenance.json": "aed11eaed4589f106126c55e498c4a5ec96ae533489f372aac8c04c2f7e5baa6",
+    "data/raw/wdi/api_snapshot/wdi_indicator_metadata.csv": "ae9e836dccbe0835d3cc0e85e3015bf8d803132be58b06bfda50a4bc05824968",
+    "data/raw/wdi/api_snapshot/asean10_wdi_annual_1990_2024.csv": "f59d1d3ddef0153cf0e21efeabcce62f6109059ae968c7928761a90cab50fce7",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2009all.xls": "d312c42014c166c2dcab10b3a9943be1142ba273478a7e4e3f2c8184da39d18d",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2009all.xls.json": "639bef468eab0b432e19a796355e220abafd7775b16caddd764845e4c23e4455",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2010all.xls": "678963ff3d80d6c5f8a8aecee33d597fffff572cfef6cf2d75e3ad273e3593eb",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2010all.xls.json": "0d37b8c3702971d9d332a4bcc4595b9829f3ffd80def302fab3f530f58ad7dc3",
+    "data/raw/imf/weo_autumn_2009_2023/weosep2011all.xls": "81ea55a9252af4b7d97899b377607ef6955d8237e18976d388053e6b17780a31",
+    "data/raw/imf/weo_autumn_2009_2023/weosep2011all.xls.json": "a6d053cad8844a590f3424cfa309d5137b99fe3d13bd065bc42b801be54c0d7e",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2012all.xls": "683bef6e02fbb11f18c099eab3b64c2a17711e6f34f30052dc777473a174363a",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2012all.xls.json": "1e60c691076a667bfb9528478bf6fc20964e1019fe9a275f0395210de97ba64a",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2013all.xls": "d1c3ce3db582284c39c772ff12873acb33723b73fa07935984fe44fa22d02dba",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2013all.xls.json": "ae5427ddca5b40b9aa599b938cb3581e95a71de9b48bfb815cef46e3595cec76",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2014all.xls": "83aef77172daf51ebc5dc3ac0b5c5d90d9703684e3491630b59f00c93e56d61e",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2014all.xls.json": "2b86fdfcc7b33068bae2ddd80038909e4d5d3317deb05b58d4a529f40ad03778",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2015all.xls": "6baa67afbaa2ede4a7193df86aab967f761e267729c3eddc07b4f74ec95799ea",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2015all.xls.json": "4a2fa014016e43a8a7052a3142e7cdfc816286b6aca80b8b406c1320a399fdb3",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2016all.xls": "b831372893a34d00e2d25b2ec6ccc75919e637d00cc707a995a0fe8225800824",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2016all.xls.json": "b217a926279bdf915fae18842cfe636805ce03132d049dec48c16183f7b17e26",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2017all.xls": "74ed6acba6393db95aafaf38787a515c0c0d7ab02a740a7727f13fe839dd1604",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2017all.xls.json": "3b7480010950522b017f22dc604ee6deea94a35cd7e8ff8828daa47179803c31",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2018all.xls": "8d1259488774ea1f84babd897eb135e87d949f2b148aec682c160a690c1d724f",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2018all.xls.json": "3ad33b8e979f98ab121fdf8c15e218a4a93b6e7826f704f3d3b80a4a8ad009dd",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2019all.xls": "a939be0d686e19b3a38d662e2f502647344a68808e35ff707d6e6189752dc688",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2019all.xls.json": "89a9139d274fed609c37843d5a6134e5f220f4484f9920ea8205dc93604c45ee",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2020all.xls": "8bad3823c5641685b7b57fba55da22efee942cd6407bb978f636869425900941",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2020all.xls.json": "0fed88de300165faefcdc3c3109ab5e2ca5c893758cfc738221e2d0a54072df3",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2021all.xls": "20d3a169e7787d4d0a67d3e3df65bd60a95245b086e94733e5f2a96d17ef7421",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2021all.xls.json": "eb9465ebaab8ee7fff429c28e6b4a01d12da85b51295b6d93892593ece07377b",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2022all.xls": "8154545eec1500d4af562bea61c59f4c6654580683f178ff2b04e37b5e9281bc",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2022all.xls.json": "4f7e5c276a1d29468387ea3492e6885a2209aad365ba3105054c4c920f88af5f",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2023all.xls": "f7fe8a123b30cdef7615b6487beff975e5a05d7ddfe50514e077c08de3ea8ae6",
+    "data/raw/imf/weo_autumn_2009_2023/weooct2023all.xls.json": "4fbf315410dd823b9789979048c6fcab9efef302befa373b48e55e8199b33962"
+  },
+  "python": "3.12.10",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "matplotlib": "3.10.9"
+  },
+  "created_utc": "2026-12-17T14:06:41.757744+00:00",
+  "notebook_path": "notebooks/15_imf_benchmarking.ipynb",
+  "policy": "reference_year_constrained_retrospective",
+  "protocol": {
+    "vintages": [
+      {
+        "origin_year": 2009,
+        "target_year": 2010,
+        "edition": "October 2009",
+        "release_date": "2009-10-01",
+        "release_date_evidence": "https://www.imf.org/en/Publications/WEO/Issues/2016/12/31/Sustaining-the-Recovery",
+        "archive_page": "https://www.imf.org/en/Publications/WEO/weo-database/2009/October",
+        "filename": "weooct2009all.xls",
+        "candidate_urls": [
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2009/WEOOct2009all.xls",
+          "https://www.imf.org/external/pubs/ft/weo/2009/02/weodata/WEOOct2009all.xls",
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2009/WEOOct2009all.ashx"
+        ],
+        "reviewed_sha256": "d312c42014c166c2dcab10b3a9943be1142ba273478a7e4e3f2c8184da39d18d",
+        "reviewed_bytes": 3893007,
+        "reviewed_country_series_rows": 6006,
+        "reviewed_encoding": "cp1252"
+      },
+      {
+        "origin_year": 2010,
+        "target_year": 2011,
+        "edition": "October 2010",
+        "release_date": "2010-10-06",
+        "release_date_evidence": "https://www.imf.org/en/news/articles/2015/09/28/04/54/tr101006",
+        "archive_page": "https://www.imf.org/en/Publications/WEO/weo-database/2010/October",
+        "filename": "weooct2010all.xls",
+        "candidate_urls": [
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2010/WEOOct2010all.xls",
+          "https://www.imf.org/external/pubs/ft/weo/2010/02/weodata/WEOOct2010all.xls",
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2010/WEOOct2010all.ashx"
+        ],
+        "reviewed_sha256": "678963ff3d80d6c5f8a8aecee33d597fffff572cfef6cf2d75e3ad273e3593eb",
+        "reviewed_bytes": 5763960,
+        "reviewed_country_series_rows": 7320,
+        "reviewed_encoding": "cp1252"
+      },
+      {
+        "origin_year": 2011,
+        "target_year": 2012,
+        "edition": "September 2011",
+        "release_date": "2011-09-20",
+        "release_date_evidence": "https://www.imf.org/en/news/articles/2015/09/28/04/54/tr092011a",
+        "archive_page": "https://www.imf.org/en/Publications/WEO/weo-database/2011/September",
+        "filename": "weosep2011all.xls",
+        "candidate_urls": [
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2011/WEOSep2011all.xls",
+          "https://www.imf.org/external/pubs/ft/weo/2011/02/weodata/WEOSep2011all.xls",
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2011/WEOSep2011all.ashx"
+        ],
+        "reviewed_sha256": "81ea55a9252af4b7d97899b377607ef6955d8237e18976d388053e6b17780a31",
+        "reviewed_bytes": 7913023,
+        "reviewed_country_series_rows": 8464,
+        "reviewed_encoding": "cp1252"
+      },
+      {
+        "origin_year": 2012,
+        "target_year": 2013,
+        "edition": "October 2012",
+        "release_date": "2012-10-09",
+        "release_date_evidence": "https://www.imf.org/en/Publications/WEO/Issues/2016/12/31/Coping-with-High-Debt-and-Sluggish-Growth",
+        "archive_page": "https://www.imf.org/en/Publications/WEO/weo-database/2012/October",
+        "filename": "weooct2012all.xls",
+        "candidate_urls": [
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2012/WEOOct2012all.xls",
+          "https://www.imf.org/external/pubs/ft/weo/2012/02/weodata/WEOOct2012all.xls",
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2012/WEOOct2012all.ashx"
+        ],
+        "reviewed_sha256": "683bef6e02fbb11f18c099eab3b64c2a17711e6f34f30052dc777473a174363a",
+        "reviewed_bytes": 8047924,
+        "reviewed_country_series_rows": 8556,
+        "reviewed_encoding": "cp1252"
+      },
+      {
+        "origin_year": 2013,
+        "target_year": 2014,
+        "edition": "October 2013",
+        "release_date": "2013-10-08",
+        "release_date_evidence": "https://www.imf.org/en/News/Articles/2015/09/28/04/54/tr100813",
+        "archive_page": "https://www.imf.org/en/Publications/WEO/weo-database/2013/October",
+        "filename": "weooct2013all.xls",
+        "candidate_urls": [
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2013/WEOOct2013all.xls",
+          "https://www.imf.org/external/pubs/ft/weo/2013/02/weodata/WEOOct2013all.xls",
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2013/WEOOct2013all.ashx"
+        ],
+        "reviewed_sha256": "d1c3ce3db582284c39c772ff12873acb33723b73fa07935984fe44fa22d02dba",
+        "reviewed_bytes": 8149342,
+        "reviewed_country_series_rows": 8316,
+        "reviewed_encoding": "cp1252"
+      },
+      {
+        "origin_year": 2014,
+        "target_year": 2015,
+        "edition": "October 2014",
+        "release_date": "2014-10-07",
+        "release_date_evidence": "https://www.imf.org/en/news/articles/2015/09/28/04/54/tr100714",
+        "archive_page": "https://www.imf.org/en/Publications/WEO/weo-database/2014/October",
+        "filename": "weooct2014all.xls",
+        "candidate_urls": [
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2014/WEOOct2014all.xls",
+          "https://www.imf.org/external/pubs/ft/weo/2014/02/weodata/WEOOct2014all.xls",
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2014/WEOOct2014all.ashx"
+        ],
+        "reviewed_sha256": "83aef77172daf51ebc5dc3ac0b5c5d90d9703684e3491630b59f00c93e56d61e",
+        "reviewed_bytes": 8331437,
+        "reviewed_country_series_rows": 8316,
+        "reviewed_encoding": "cp1252"
+      },
+      {
+        "origin_year": 2015,
+        "target_year": 2016,
+        "edition": "October 2015",
+        "release_date": "2015-10-06",
+        "release_date_evidence": "https://www.imf.org/en/news/articles/2015/09/28/04/54/tr100615",
+        "archive_page": "https://www.imf.org/en/Publications/WEO/weo-database/2015/October",
+        "filename": "weooct2015all.xls",
+        "candidate_urls": [
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2015/WEOOct2015all.xls",
+          "https://www.imf.org/external/pubs/ft/weo/2015/02/weodata/WEOOct2015all.xls",
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2015/WEOOct2015all.ashx"
+        ],
+        "reviewed_sha256": "6baa67afbaa2ede4a7193df86aab967f761e267729c3eddc07b4f74ec95799ea",
+        "reviewed_bytes": 8497145,
+        "reviewed_country_series_rows": 8316,
+        "reviewed_encoding": "cp1252"
+      },
+      {
+        "origin_year": 2016,
+        "target_year": 2017,
+        "edition": "October 2016",
+        "release_date": "2016-10-04",
+        "release_date_evidence": "https://www.imf.org/en/news/articles/2016/10/04/am16-tr100416-transcript-of-october-2016-world-economic-outlook",
+        "archive_page": "https://www.imf.org/en/Publications/WEO/weo-database/2016/October",
+        "filename": "weooct2016all.xls",
+        "candidate_urls": [
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2016/WEOOct2016all.xls",
+          "https://www.imf.org/external/pubs/ft/weo/2016/02/weodata/WEOOct2016all.xls",
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2016/WEOOct2016all.ashx"
+        ],
+        "reviewed_sha256": "b831372893a34d00e2d25b2ec6ccc75919e637d00cc707a995a0fe8225800824",
+        "reviewed_bytes": 8606364,
+        "reviewed_country_series_rows": 8404,
+        "reviewed_encoding": "cp1252"
+      },
+      {
+        "origin_year": 2017,
+        "target_year": 2018,
+        "edition": "October 2017",
+        "release_date": "2017-10-10",
+        "release_date_evidence": "https://www.imf.org/en/publications/weo/issues/2017/09/19/world-economic-outlook-october-2017",
+        "archive_page": "https://www.imf.org/en/Publications/WEO/weo-database/2017/October",
+        "filename": "weooct2017all.xls",
+        "candidate_urls": [
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2017/WEOOct2017all.xls",
+          "https://www.imf.org/external/pubs/ft/weo/2017/02/weodata/WEOOct2017all.xls",
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2017/WEOOct2017all.ashx"
+        ],
+        "reviewed_sha256": "74ed6acba6393db95aafaf38787a515c0c0d7ab02a740a7727f13fe839dd1604",
+        "reviewed_bytes": 9042209,
+        "reviewed_country_series_rows": 8685,
+        "reviewed_encoding": "cp1252"
+      },
+      {
+        "origin_year": 2018,
+        "target_year": 2019,
+        "edition": "October 2018",
+        "release_date": "2018-10-09",
+        "release_date_evidence": "https://www.imf.org/en/news/articles/2018/10/09/tr100918-transcript-of-press-conference-on-release-of-october-2018-world-economic-outlook",
+        "archive_page": "https://www.imf.org/en/Publications/WEO/weo-database/2018/October",
+        "filename": "weooct2018all.xls",
+        "candidate_urls": [
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2018/WEOOct2018all.xls",
+          "https://www.imf.org/external/pubs/ft/weo/2018/02/weodata/WEOOct2018all.xls",
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2018/WEOOct2018all.ashx"
+        ],
+        "reviewed_sha256": "8d1259488774ea1f84babd897eb135e87d949f2b148aec682c160a690c1d724f",
+        "reviewed_bytes": 9262257,
+        "reviewed_country_series_rows": 8730,
+        "reviewed_encoding": "cp1252"
+      },
+      {
+        "origin_year": 2019,
+        "target_year": 2020,
+        "edition": "October 2019",
+        "release_date": "2019-10-15",
+        "release_date_evidence": "https://www.imf.org/en/Publications/weo/Issues/2019/10/01/world-economic-outlook-october-2019",
+        "archive_page": "https://www.imf.org/en/Publications/WEO/weo-database/2019/October",
+        "filename": "weooct2019all.xls",
+        "candidate_urls": [
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2019/WEOOct2019all.xls",
+          "https://www.imf.org/external/pubs/ft/weo/2019/02/weodata/WEOOct2019all.xls",
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2019/WEOOct2019all.ashx"
+        ],
+        "reviewed_sha256": "a939be0d686e19b3a38d662e2f502647344a68808e35ff707d6e6189752dc688",
+        "reviewed_bytes": 9364628,
+        "reviewed_country_series_rows": 8730,
+        "reviewed_encoding": "cp1252"
+      },
+      {
+        "origin_year": 2020,
+        "target_year": 2021,
+        "edition": "October 2020",
+        "release_date": "2020-10-13",
+        "release_date_evidence": "https://www.imf.org/en/News/Articles/2020/10/13/tr101320-transcript-of-october-2020-world-economic-outlook-press-briefing",
+        "archive_page": "https://www.imf.org/en/Publications/WEO/weo-database/2020/October",
+        "filename": "weooct2020all.xls",
+        "candidate_urls": [
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2020/02/WEOOct2020all.xls",
+          "https://www.imf.org/external/pubs/ft/weo/2020/02/weodata/WEOOct2020all.xls",
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2020/02/WEOOct2020all.ashx"
+        ],
+        "reviewed_sha256": "8bad3823c5641685b7b57fba55da22efee942cd6407bb978f636869425900941",
+        "reviewed_bytes": 19222360,
+        "reviewed_country_series_rows": 8775,
+        "reviewed_encoding": "utf-16"
+      },
+      {
+        "origin_year": 2021,
+        "target_year": 2022,
+        "edition": "October 2021",
+        "release_date": "2021-10-12",
+        "release_date_evidence": "https://www.imf.org/en/publications/weo/issues/2021/10/12/world-economic-outlook-october-2021",
+        "archive_page": "https://www.imf.org/en/Publications/WEO/weo-database/2021/October",
+        "filename": "weooct2021all.xls",
+        "candidate_urls": [
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2021/WEOOct2021all.xls",
+          "https://www.imf.org/external/pubs/ft/weo/2021/02/weodata/WEOOct2021all.xls",
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2021/WEOOct2021all.ashx"
+        ],
+        "reviewed_sha256": "20d3a169e7787d4d0a67d3e3df65bd60a95245b086e94733e5f2a96d17ef7421",
+        "reviewed_bytes": 9794234,
+        "reviewed_country_series_rows": 8820,
+        "reviewed_encoding": "cp1252"
+      },
+      {
+        "origin_year": 2022,
+        "target_year": 2023,
+        "edition": "October 2022",
+        "release_date": "2022-10-11",
+        "release_date_evidence": "https://www.imf.org/en/Publications/WEO/Issues/2022/10/11/world-economic-outlook-october-2022",
+        "archive_page": "https://www.imf.org/en/Publications/WEO/weo-database/2022/October",
+        "filename": "weooct2022all.xls",
+        "candidate_urls": [
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2022/WEOOct2022all.xls",
+          "https://www.imf.org/external/pubs/ft/weo/2022/02/weodata/WEOOct2022all.xls",
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2022/WEOOct2022all.ashx"
+        ],
+        "reviewed_sha256": "8154545eec1500d4af562bea61c59f4c6654580683f178ff2b04e37b5e9281bc",
+        "reviewed_bytes": 9908404,
+        "reviewed_country_series_rows": 8624,
+        "reviewed_encoding": "cp1252"
+      },
+      {
+        "origin_year": 2023,
+        "target_year": 2024,
+        "edition": "October 2023",
+        "release_date": "2023-10-10",
+        "release_date_evidence": "https://www.imf.org/en/Publications/WEO/issues/2023/10/10/world-economic-outlook-october-2023",
+        "archive_page": "https://www.imf.org/en/Publications/WEO/weo-database/2023/October",
+        "filename": "weooct2023all.xls",
+        "candidate_urls": [
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2023/WEOOct2023all.xls",
+          "https://www.imf.org/external/pubs/ft/weo/2023/02/weodata/WEOOct2023all.xls",
+          "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/2023/WEOOct2023all.ashx"
+        ],
+        "reviewed_sha256": "f7fe8a123b30cdef7615b6487beff975e5a05d7ddfe50514e077c08de3ea8ae6",
+        "reviewed_bytes": 9984224,
+        "reviewed_country_series_rows": 8624,
+        "reviewed_encoding": "cp1252"
+      }
+    ],
+    "indicator_codes": {
+      "gdp_growth": "NGDP_RPCH",
+      "inflation": "PCPIPCH"
+    },
+    "level_codes": {
+      "gdp_growth": "NGDP_R",
+      "inflation": "PCPI"
+    },
+    "targets": [
+      "gdp_growth",
+      "inflation"
+    ],
+    "countries": [
+      "BRN",
+      "KHM",
+      "IDN",
+      "LAO",
+      "MYS",
+      "MMR",
+      "PHL",
+      "SGP",
+      "THA",
+      "VNM"
+    ],
+    "target_years": [
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "configs": [
+      [
+        "naive",
+        "annual_native"
+      ],
+      [
+        "arima",
+        "annual_native"
+      ],
+      [
+        "xgboost",
+        "annual"
+      ],
+      [
+        "xgboost",
+        "carry_forward"
+      ],
+      [
+        "xgboost",
+        "linear_interpolation"
+      ],
+      [
+        "lstm",
+        "annual"
+      ],
+      [
+        "lstm",
+        "carry_forward"
+      ],
+      [
+        "lstm",
+        "linear_interpolation"
+      ],
+      [
+        "attention_lstm",
+        "annual"
+      ],
+      [
+        "attention_lstm",
+        "carry_forward"
+      ],
+      [
+        "attention_lstm",
+        "linear_interpolation"
+      ],
+      [
+        "xgboost+lstm",
+        "annual"
+      ],
+      [
+        "xgboost+lstm",
+        "carry_forward"
+      ],
+      [
+        "xgboost+lstm",
+        "linear_interpolation"
+      ],
+      [
+        "xgboost+arima",
+        "annual"
+      ],
+      [
+        "xgboost+arima",
+        "carry_forward"
+      ],
+      [
+        "xgboost+arima",
+        "linear_interpolation"
+      ],
+      [
+        "xgboost+attention_lstm",
+        "annual"
+      ],
+      [
+        "xgboost+attention_lstm",
+        "carry_forward"
+      ],
+      [
+        "xgboost+attention_lstm",
+        "linear_interpolation"
+      ]
+    ],
+    "weighting": "equal years, equal eligible countries within year",
+    "main_support": "common matched WDI outcomes, valid principal predictions, eligible IMF forecasts",
+    "period_policy": "exclude Myanmar for both targets until fiscal/calendar periods reconciled; exclude known noncalendar or ambiguous fiscal period notes; accept explicit calendar or general calendar convention without contrary target/level notes; explicit-calendar sensitivity separately",
+    "mape": "exclude exact zero observed values, rebalance years; disclose minimum absolute nonzero outcome",
+    "formal_tests": false,
+    "information_equivalent": false,
+    "acquisition_mode": "manual_official_archive_operator_attested"
+  },
+  "archive_editions": 15,
+  "archive_acquisition_method": "manual_official_archive_operator_attested",
+  "archive_remote_byte_identity_verified": false,
+  "archive_bytes_match_reviewed_operator_upload": true,
+  "notebook14_full_source_sha256": "ea4fecc42ba1a159f157603e97a7dfc703f0669e7dbfe978d687dc12c7872d33",
+  "nominal_origin_years": [
+    2009,
+    2023
+  ],
+  "principal_target_years": [
+    2010,
+    2024
+  ],
+  "imf_benchmark_performed": true,
+  "historical_publication_availability_verified": false,
+  "information_equivalent": false,
+  "formal_tests_performed": false,
+  "principal_forecasts_modified": false,
+  "principal_evaluation_modified": false,
+  "principal_model_reselection": false,
+  "matched_counts": {
+    "gdp_growth": 134,
+    "inflation": 135
+  },
+  "rows": {
+    "matched_benchmark_metrics.csv": 84,
+    "annual_paired_losses.csv": 600,
+    "country_benchmark_metrics.csv": 400,
+    "benchmark_coverage.csv": 300,
+    "matched_forecast_register.csv": 6000,
+    "imf_forecast_archive.csv": 300,
+    "weo_edition_register.csv": 15,
+    "wdi_target_definitions.csv": 2
+  },
+  "files": {
+    "annual_paired_losses.csv": "6b6212fdeca8f776944f37f66f6c77873a6d3d79105a82f091403540670791b2",
+    "benchmark_coverage.csv": "0516b250ba1412ade88ea719816288c0aed5e82d900c3f67610ad0cbce2b3784",
+    "country_benchmark_metrics.csv": "947f7b0689409479ff0cb0476dffcdf6dae6e0d4e63a7b73000fd495abbaf407",
+    "figure_15_01_matched_imf_rmse.pdf": "1a81dc165979a2bae431598bbcf93be14734d41a59c1bae803c9c661c412d87d",
+    "figure_15_01_matched_imf_rmse.png": "120a7faf8db244810292fbff9e7446403bf8c478e7684c7fe400b7aabd37f602",
+    "figure_15_02_annual_paired_losses.pdf": "3e71a4957b19dadfb4f7e5867fc2aad4bb0eb7971b77c525f11bdd06c3af6923",
+    "figure_15_02_annual_paired_losses.png": "9c5d47f417b2b45a93c631f83eab4de1a180a7b374e9e27c01e52a8df1597581",
+    "figure_captions.md": "dea86b25c30a3a69b53208850b61eebe1fb2c26a1c39a7edb13035899fc4a1e6",
+    "imf_forecast_archive.csv": "093cefb03f10dfef52eed8f26b99f7acddb420ccbb9eb68b0103ad061e65020a",
+    "matched_benchmark_metrics.csv": "883c2621c92a8b0ca1f5e0773b645806f07c59058866af8d219708503f738abc",
+    "matched_forecast_register.csv": "567afa75cfb6de386a5a59b2c69c9e082ac711096832be6e94b32b4f0ab9be92",
+    "wdi_target_definitions.csv": "0794b7e32626bb21870c370fc8b05c6ba91db2eb79b9b645ed582fc1999db96a",
+    "weo_edition_register.csv": "50a114834a03fce53f511116224f7f482335b5004527275c3882298e2d172960"
+  }
+}

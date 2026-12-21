@@ -1,0 +1,15 @@
+[theme]
+base="light"
+primaryColor="#315E99"
+backgroundColor="#F3F5F7"
+secondaryBackgroundColor="#E9EEF4"
+textColor="#263445"
+font="sans serif"
+
+[theme.sidebar]
+backgroundColor="#14243C"
+secondaryBackgroundColor="#28425E"
+textColor="#EDF3FA"
+primaryColor="#B49A64"
+
+[server]

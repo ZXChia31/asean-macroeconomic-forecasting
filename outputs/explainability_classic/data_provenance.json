@@ -1,0 +1,50 @@
+{
+  "schema": "FYP2_EXPLAINABILITY_CLASSIC",
+  "original_explanation_id": "0d649875791861d918bac838a8db0f86aa82d56464e2384429dd3c6a08227a8f",
+  "original_manifest_sha256": "72ec571812d634928861d2acd6d2fc635ba534cc506a9e2fcad1d0a944ecc61d",
+  "original_notebook_prefix_sha256": "164398a2fb2d41084c362c5e5b4946e7ff0a875bd56cbd58b0c80b07894e0df8",
+  "notebook_source_sha256": "293307e523f6b0a51910d5ace5b5fb6edfbe6c75c0815396f3c66bab55dacdfa",
+  "protocol": "terminal_native_beeswarm; grouped native waterfall; outcome-blind maximum-overlap PDP; latest feasible origin",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "shap": "0.54.1",
+    "matplotlib": "3.11.2",
+    "xgboost": "3.2.0"
+  },
+  "supplement_id": "2b8d7c080bb2cdd476db443279ee91bb98dfe733e679246fdd3675e0275deca0",
+  "principal_forecasts_modified": false,
+  "forecast_models_retrained": false,
+  "principal_model_reselection": false,
+  "rows": {
+    "terminal_shap.csv": 9000,
+    "pdp_cohort_feasibility.csv": 60,
+    "pdp_local.csv": 160,
+    "pdp_summary.csv": 40
+  },
+  "figure_names": [
+    "shap_beeswarm_gdp_growth",
+    "shap_waterfall_gdp_growth",
+    "shap_beeswarm_inflation",
+    "shap_waterfall_inflation",
+    "xgboost_pdp_overlap_cohort"
+  ],
+  "pdp_configuration_count": 4,
+  "files": {
+    "figure_captions.md": "12055eacc31c67b803dc7c6bf5e74b101b36ac141bd49829b50f04833accf485",
+    "pdp_cohort_feasibility.csv": "6b06329817a3ea5df8181391379bf7d15abd8ab6124abf5e8ef461374a4d4356",
+    "pdp_local.csv": "e5298e3d6044b343aa8eb6efe321bb2c4a0c09296692fae78731ba96085a75a4",
+    "pdp_summary.csv": "c78a9f6a47d2eada0b686d5a78344294cc8f1c569b6c4f3442d3b359f7c47105",
+    "shap_beeswarm_gdp_growth.pdf": "04ec085574784c9eb1e95928aed89b486d2a88c34f41458ff698d941e4281da8",
+    "shap_beeswarm_gdp_growth.png": "10ca7e5a9589667ba574e5e9420e4e6b0577341a78e4734495cd8e8edaf20ef2",
+    "shap_beeswarm_inflation.pdf": "4ba62c5a9ea939e61d078bcc922666712b9e69f7b0c9effb35e2954bcd502dff",
+    "shap_beeswarm_inflation.png": "5565eb93719a67555ece4d60640c36cf9440a34d57a9ffd6cfcbf05d30802343",
+    "shap_waterfall_gdp_growth.pdf": "313eed8d8f96778dfdfafa61c1e72b285f991cca2987f42d3ad83a6f833bd280",
+    "shap_waterfall_gdp_growth.png": "be3713be451b624e84269c64a506066fb577bc6d08dd6473d37fff6eaf70b8f8",
+    "shap_waterfall_inflation.pdf": "804560967466fc7576c53bc30fa45b85b17d3894faed4061d016f754444d497b",
+    "shap_waterfall_inflation.png": "b6f7590a8ee6f9ecc1ae1caf46cd1b504bcabd0be80104123b33a72939e81919",
+    "terminal_shap.csv": "681890ab5084bd8c963db46305956cc14a11380774c43350cfeb311dfb34a181",
+    "xgboost_pdp_overlap_cohort.pdf": "68fad83d2e990660872f537179f8d2f15d0b0e9968e4fee3eda190e9d22fcd6b",
+    "xgboost_pdp_overlap_cohort.png": "80fbea77036c83ed5fa413fabab60de1716194827659d16d41ea19a8ffddee16"
+  }
+}

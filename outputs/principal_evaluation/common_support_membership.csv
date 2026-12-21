@@ -1,0 +1,886 @@
+target,scope,stratum,sample_id
+gdp_growth,regional,ASEAN-10,BRN:gdp_growth:2010
+gdp_growth,regional,ASEAN-10,BRN:gdp_growth:2011
+gdp_growth,regional,ASEAN-10,BRN:gdp_growth:2012
+gdp_growth,regional,ASEAN-10,BRN:gdp_growth:2013
+gdp_growth,regional,ASEAN-10,BRN:gdp_growth:2014
+gdp_growth,regional,ASEAN-10,BRN:gdp_growth:2015
+gdp_growth,regional,ASEAN-10,BRN:gdp_growth:2016
+gdp_growth,regional,ASEAN-10,BRN:gdp_growth:2017
+gdp_growth,regional,ASEAN-10,BRN:gdp_growth:2018
+gdp_growth,regional,ASEAN-10,BRN:gdp_growth:2019
+gdp_growth,regional,ASEAN-10,BRN:gdp_growth:2020
+gdp_growth,regional,ASEAN-10,BRN:gdp_growth:2021
+gdp_growth,regional,ASEAN-10,BRN:gdp_growth:2022
+gdp_growth,regional,ASEAN-10,BRN:gdp_growth:2023
+gdp_growth,regional,ASEAN-10,BRN:gdp_growth:2024
+gdp_growth,regional,ASEAN-10,IDN:gdp_growth:2010
+gdp_growth,regional,ASEAN-10,IDN:gdp_growth:2011
+gdp_growth,regional,ASEAN-10,IDN:gdp_growth:2012
+gdp_growth,regional,ASEAN-10,IDN:gdp_growth:2013
+gdp_growth,regional,ASEAN-10,IDN:gdp_growth:2014
+gdp_growth,regional,ASEAN-10,IDN:gdp_growth:2015
+gdp_growth,regional,ASEAN-10,IDN:gdp_growth:2016
+gdp_growth,regional,ASEAN-10,IDN:gdp_growth:2017
+gdp_growth,regional,ASEAN-10,IDN:gdp_growth:2018
+gdp_growth,regional,ASEAN-10,IDN:gdp_growth:2019
+gdp_growth,regional,ASEAN-10,IDN:gdp_growth:2020
+gdp_growth,regional,ASEAN-10,IDN:gdp_growth:2021
+gdp_growth,regional,ASEAN-10,IDN:gdp_growth:2022
+gdp_growth,regional,ASEAN-10,IDN:gdp_growth:2023
+gdp_growth,regional,ASEAN-10,IDN:gdp_growth:2024
+gdp_growth,regional,ASEAN-10,KHM:gdp_growth:2010
+gdp_growth,regional,ASEAN-10,KHM:gdp_growth:2011
+gdp_growth,regional,ASEAN-10,KHM:gdp_growth:2012
+gdp_growth,regional,ASEAN-10,KHM:gdp_growth:2013
+gdp_growth,regional,ASEAN-10,KHM:gdp_growth:2014
+gdp_growth,regional,ASEAN-10,KHM:gdp_growth:2015
+gdp_growth,regional,ASEAN-10,KHM:gdp_growth:2016
+gdp_growth,regional,ASEAN-10,KHM:gdp_growth:2017
+gdp_growth,regional,ASEAN-10,KHM:gdp_growth:2018
+gdp_growth,regional,ASEAN-10,KHM:gdp_growth:2019
+gdp_growth,regional,ASEAN-10,KHM:gdp_growth:2020
+gdp_growth,regional,ASEAN-10,KHM:gdp_growth:2021
+gdp_growth,regional,ASEAN-10,KHM:gdp_growth:2022
+gdp_growth,regional,ASEAN-10,KHM:gdp_growth:2023
+gdp_growth,regional,ASEAN-10,KHM:gdp_growth:2024
+gdp_growth,regional,ASEAN-10,LAO:gdp_growth:2010
+gdp_growth,regional,ASEAN-10,LAO:gdp_growth:2011
+gdp_growth,regional,ASEAN-10,LAO:gdp_growth:2012
+gdp_growth,regional,ASEAN-10,LAO:gdp_growth:2013
+gdp_growth,regional,ASEAN-10,LAO:gdp_growth:2014
+gdp_growth,regional,ASEAN-10,LAO:gdp_growth:2015
+gdp_growth,regional,ASEAN-10,LAO:gdp_growth:2016
+gdp_growth,regional,ASEAN-10,LAO:gdp_growth:2017
+gdp_growth,regional,ASEAN-10,LAO:gdp_growth:2018
+gdp_growth,regional,ASEAN-10,LAO:gdp_growth:2019
+gdp_growth,regional,ASEAN-10,LAO:gdp_growth:2020
+gdp_growth,regional,ASEAN-10,LAO:gdp_growth:2021
+gdp_growth,regional,ASEAN-10,LAO:gdp_growth:2022
+gdp_growth,regional,ASEAN-10,LAO:gdp_growth:2023
+gdp_growth,regional,ASEAN-10,LAO:gdp_growth:2024
+gdp_growth,regional,ASEAN-10,MMR:gdp_growth:2010
+gdp_growth,regional,ASEAN-10,MMR:gdp_growth:2011
+gdp_growth,regional,ASEAN-10,MMR:gdp_growth:2012
+gdp_growth,regional,ASEAN-10,MMR:gdp_growth:2013
+gdp_growth,regional,ASEAN-10,MMR:gdp_growth:2014
+gdp_growth,regional,ASEAN-10,MMR:gdp_growth:2015
+gdp_growth,regional,ASEAN-10,MMR:gdp_growth:2016
+gdp_growth,regional,ASEAN-10,MMR:gdp_growth:2017
+gdp_growth,regional,ASEAN-10,MMR:gdp_growth:2018
+gdp_growth,regional,ASEAN-10,MMR:gdp_growth:2019
+gdp_growth,regional,ASEAN-10,MMR:gdp_growth:2020
+gdp_growth,regional,ASEAN-10,MMR:gdp_growth:2021
+gdp_growth,regional,ASEAN-10,MMR:gdp_growth:2022
+gdp_growth,regional,ASEAN-10,MMR:gdp_growth:2023
+gdp_growth,regional,ASEAN-10,MMR:gdp_growth:2024
+gdp_growth,regional,ASEAN-10,MYS:gdp_growth:2010
+gdp_growth,regional,ASEAN-10,MYS:gdp_growth:2011
+gdp_growth,regional,ASEAN-10,MYS:gdp_growth:2012
+gdp_growth,regional,ASEAN-10,MYS:gdp_growth:2013
+gdp_growth,regional,ASEAN-10,MYS:gdp_growth:2014
+gdp_growth,regional,ASEAN-10,MYS:gdp_growth:2015
+gdp_growth,regional,ASEAN-10,MYS:gdp_growth:2016
+gdp_growth,regional,ASEAN-10,MYS:gdp_growth:2017
+gdp_growth,regional,ASEAN-10,MYS:gdp_growth:2018
+gdp_growth,regional,ASEAN-10,MYS:gdp_growth:2019
+gdp_growth,regional,ASEAN-10,MYS:gdp_growth:2020
+gdp_growth,regional,ASEAN-10,MYS:gdp_growth:2021
+gdp_growth,regional,ASEAN-10,MYS:gdp_growth:2022
+gdp_growth,regional,ASEAN-10,MYS:gdp_growth:2023
+gdp_growth,regional,ASEAN-10,MYS:gdp_growth:2024
+gdp_growth,regional,ASEAN-10,PHL:gdp_growth:2010
+gdp_growth,regional,ASEAN-10,PHL:gdp_growth:2011
+gdp_growth,regional,ASEAN-10,PHL:gdp_growth:2012
+gdp_growth,regional,ASEAN-10,PHL:gdp_growth:2013
+gdp_growth,regional,ASEAN-10,PHL:gdp_growth:2014
+gdp_growth,regional,ASEAN-10,PHL:gdp_growth:2015
+gdp_growth,regional,ASEAN-10,PHL:gdp_growth:2016
+gdp_growth,regional,ASEAN-10,PHL:gdp_growth:2017
+gdp_growth,regional,ASEAN-10,PHL:gdp_growth:2018
+gdp_growth,regional,ASEAN-10,PHL:gdp_growth:2019
+gdp_growth,regional,ASEAN-10,PHL:gdp_growth:2020
+gdp_growth,regional,ASEAN-10,PHL:gdp_growth:2021
+gdp_growth,regional,ASEAN-10,PHL:gdp_growth:2022
+gdp_growth,regional,ASEAN-10,PHL:gdp_growth:2023
+gdp_growth,regional,ASEAN-10,PHL:gdp_growth:2024
+gdp_growth,regional,ASEAN-10,SGP:gdp_growth:2010
+gdp_growth,regional,ASEAN-10,SGP:gdp_growth:2011
+gdp_growth,regional,ASEAN-10,SGP:gdp_growth:2012
+gdp_growth,regional,ASEAN-10,SGP:gdp_growth:2013
+gdp_growth,regional,ASEAN-10,SGP:gdp_growth:2014
+gdp_growth,regional,ASEAN-10,SGP:gdp_growth:2015
+gdp_growth,regional,ASEAN-10,SGP:gdp_growth:2016
+gdp_growth,regional,ASEAN-10,SGP:gdp_growth:2017
+gdp_growth,regional,ASEAN-10,SGP:gdp_growth:2018
+gdp_growth,regional,ASEAN-10,SGP:gdp_growth:2019
+gdp_growth,regional,ASEAN-10,SGP:gdp_growth:2020
+gdp_growth,regional,ASEAN-10,SGP:gdp_growth:2021
+gdp_growth,regional,ASEAN-10,SGP:gdp_growth:2022
+gdp_growth,regional,ASEAN-10,SGP:gdp_growth:2023
+gdp_growth,regional,ASEAN-10,SGP:gdp_growth:2024
+gdp_growth,regional,ASEAN-10,THA:gdp_growth:2010
+gdp_growth,regional,ASEAN-10,THA:gdp_growth:2011
+gdp_growth,regional,ASEAN-10,THA:gdp_growth:2012
+gdp_growth,regional,ASEAN-10,THA:gdp_growth:2013
+gdp_growth,regional,ASEAN-10,THA:gdp_growth:2014
+gdp_growth,regional,ASEAN-10,THA:gdp_growth:2015
+gdp_growth,regional,ASEAN-10,THA:gdp_growth:2016
+gdp_growth,regional,ASEAN-10,THA:gdp_growth:2017
+gdp_growth,regional,ASEAN-10,THA:gdp_growth:2018
+gdp_growth,regional,ASEAN-10,THA:gdp_growth:2019
+gdp_growth,regional,ASEAN-10,THA:gdp_growth:2020
+gdp_growth,regional,ASEAN-10,THA:gdp_growth:2021
+gdp_growth,regional,ASEAN-10,THA:gdp_growth:2022
+gdp_growth,regional,ASEAN-10,THA:gdp_growth:2023
+gdp_growth,regional,ASEAN-10,THA:gdp_growth:2024
+gdp_growth,regional,ASEAN-10,VNM:gdp_growth:2010
+gdp_growth,regional,ASEAN-10,VNM:gdp_growth:2011
+gdp_growth,regional,ASEAN-10,VNM:gdp_growth:2012
+gdp_growth,regional,ASEAN-10,VNM:gdp_growth:2013
+gdp_growth,regional,ASEAN-10,VNM:gdp_growth:2014
+gdp_growth,regional,ASEAN-10,VNM:gdp_growth:2015
+gdp_growth,regional,ASEAN-10,VNM:gdp_growth:2016
+gdp_growth,regional,ASEAN-10,VNM:gdp_growth:2017
+gdp_growth,regional,ASEAN-10,VNM:gdp_growth:2018
+gdp_growth,regional,ASEAN-10,VNM:gdp_growth:2019
+gdp_growth,regional,ASEAN-10,VNM:gdp_growth:2020
+gdp_growth,regional,ASEAN-10,VNM:gdp_growth:2021
+gdp_growth,regional,ASEAN-10,VNM:gdp_growth:2022
+gdp_growth,regional,ASEAN-10,VNM:gdp_growth:2023
+gdp_growth,regional,ASEAN-10,VNM:gdp_growth:2024
+gdp_growth,income_group,High income,BRN:gdp_growth:2010
+gdp_growth,income_group,High income,BRN:gdp_growth:2011
+gdp_growth,income_group,High income,BRN:gdp_growth:2012
+gdp_growth,income_group,High income,BRN:gdp_growth:2013
+gdp_growth,income_group,High income,BRN:gdp_growth:2014
+gdp_growth,income_group,High income,BRN:gdp_growth:2015
+gdp_growth,income_group,High income,BRN:gdp_growth:2016
+gdp_growth,income_group,High income,BRN:gdp_growth:2017
+gdp_growth,income_group,High income,BRN:gdp_growth:2018
+gdp_growth,income_group,High income,BRN:gdp_growth:2019
+gdp_growth,income_group,High income,BRN:gdp_growth:2020
+gdp_growth,income_group,High income,BRN:gdp_growth:2021
+gdp_growth,income_group,High income,BRN:gdp_growth:2022
+gdp_growth,income_group,High income,BRN:gdp_growth:2023
+gdp_growth,income_group,High income,BRN:gdp_growth:2024
+gdp_growth,income_group,High income,SGP:gdp_growth:2010
+gdp_growth,income_group,High income,SGP:gdp_growth:2011
+gdp_growth,income_group,High income,SGP:gdp_growth:2012
+gdp_growth,income_group,High income,SGP:gdp_growth:2013
+gdp_growth,income_group,High income,SGP:gdp_growth:2014
+gdp_growth,income_group,High income,SGP:gdp_growth:2015
+gdp_growth,income_group,High income,SGP:gdp_growth:2016
+gdp_growth,income_group,High income,SGP:gdp_growth:2017
+gdp_growth,income_group,High income,SGP:gdp_growth:2018
+gdp_growth,income_group,High income,SGP:gdp_growth:2019
+gdp_growth,income_group,High income,SGP:gdp_growth:2020
+gdp_growth,income_group,High income,SGP:gdp_growth:2021
+gdp_growth,income_group,High income,SGP:gdp_growth:2022
+gdp_growth,income_group,High income,SGP:gdp_growth:2023
+gdp_growth,income_group,High income,SGP:gdp_growth:2024
+gdp_growth,income_group,Upper-middle income,IDN:gdp_growth:2010
+gdp_growth,income_group,Upper-middle income,IDN:gdp_growth:2011
+gdp_growth,income_group,Upper-middle income,IDN:gdp_growth:2012
+gdp_growth,income_group,Upper-middle income,IDN:gdp_growth:2013
+gdp_growth,income_group,Upper-middle income,IDN:gdp_growth:2014
+gdp_growth,income_group,Upper-middle income,IDN:gdp_growth:2015
+gdp_growth,income_group,Upper-middle income,IDN:gdp_growth:2016
+gdp_growth,income_group,Upper-middle income,IDN:gdp_growth:2017
+gdp_growth,income_group,Upper-middle income,IDN:gdp_growth:2018
+gdp_growth,income_group,Upper-middle income,IDN:gdp_growth:2019
+gdp_growth,income_group,Upper-middle income,IDN:gdp_growth:2020
+gdp_growth,income_group,Upper-middle income,IDN:gdp_growth:2021
+gdp_growth,income_group,Upper-middle income,IDN:gdp_growth:2022
+gdp_growth,income_group,Upper-middle income,IDN:gdp_growth:2023
+gdp_growth,income_group,Upper-middle income,IDN:gdp_growth:2024
+gdp_growth,income_group,Upper-middle income,MYS:gdp_growth:2010
+gdp_growth,income_group,Upper-middle income,MYS:gdp_growth:2011
+gdp_growth,income_group,Upper-middle income,MYS:gdp_growth:2012
+gdp_growth,income_group,Upper-middle income,MYS:gdp_growth:2013
+gdp_growth,income_group,Upper-middle income,MYS:gdp_growth:2014
+gdp_growth,income_group,Upper-middle income,MYS:gdp_growth:2015
+gdp_growth,income_group,Upper-middle income,MYS:gdp_growth:2016
+gdp_growth,income_group,Upper-middle income,MYS:gdp_growth:2017
+gdp_growth,income_group,Upper-middle income,MYS:gdp_growth:2018
+gdp_growth,income_group,Upper-middle income,MYS:gdp_growth:2019
+gdp_growth,income_group,Upper-middle income,MYS:gdp_growth:2020
+gdp_growth,income_group,Upper-middle income,MYS:gdp_growth:2021
+gdp_growth,income_group,Upper-middle income,MYS:gdp_growth:2022
+gdp_growth,income_group,Upper-middle income,MYS:gdp_growth:2023
+gdp_growth,income_group,Upper-middle income,MYS:gdp_growth:2024
+gdp_growth,income_group,Upper-middle income,THA:gdp_growth:2010
+gdp_growth,income_group,Upper-middle income,THA:gdp_growth:2011
+gdp_growth,income_group,Upper-middle income,THA:gdp_growth:2012
+gdp_growth,income_group,Upper-middle income,THA:gdp_growth:2013
+gdp_growth,income_group,Upper-middle income,THA:gdp_growth:2014
+gdp_growth,income_group,Upper-middle income,THA:gdp_growth:2015
+gdp_growth,income_group,Upper-middle income,THA:gdp_growth:2016
+gdp_growth,income_group,Upper-middle income,THA:gdp_growth:2017
+gdp_growth,income_group,Upper-middle income,THA:gdp_growth:2018
+gdp_growth,income_group,Upper-middle income,THA:gdp_growth:2019
+gdp_growth,income_group,Upper-middle income,THA:gdp_growth:2020
+gdp_growth,income_group,Upper-middle income,THA:gdp_growth:2021
+gdp_growth,income_group,Upper-middle income,THA:gdp_growth:2022
+gdp_growth,income_group,Upper-middle income,THA:gdp_growth:2023
+gdp_growth,income_group,Upper-middle income,THA:gdp_growth:2024
+gdp_growth,income_group,Lower-middle income,KHM:gdp_growth:2010
+gdp_growth,income_group,Lower-middle income,KHM:gdp_growth:2011
+gdp_growth,income_group,Lower-middle income,KHM:gdp_growth:2012
+gdp_growth,income_group,Lower-middle income,KHM:gdp_growth:2013
+gdp_growth,income_group,Lower-middle income,KHM:gdp_growth:2014
+gdp_growth,income_group,Lower-middle income,KHM:gdp_growth:2015
+gdp_growth,income_group,Lower-middle income,KHM:gdp_growth:2016
+gdp_growth,income_group,Lower-middle income,KHM:gdp_growth:2017
+gdp_growth,income_group,Lower-middle income,KHM:gdp_growth:2018
+gdp_growth,income_group,Lower-middle income,KHM:gdp_growth:2019
+gdp_growth,income_group,Lower-middle income,KHM:gdp_growth:2020
+gdp_growth,income_group,Lower-middle income,KHM:gdp_growth:2021
+gdp_growth,income_group,Lower-middle income,KHM:gdp_growth:2022
+gdp_growth,income_group,Lower-middle income,KHM:gdp_growth:2023
+gdp_growth,income_group,Lower-middle income,KHM:gdp_growth:2024
+gdp_growth,income_group,Lower-middle income,LAO:gdp_growth:2010
+gdp_growth,income_group,Lower-middle income,LAO:gdp_growth:2011
+gdp_growth,income_group,Lower-middle income,LAO:gdp_growth:2012
+gdp_growth,income_group,Lower-middle income,LAO:gdp_growth:2013
+gdp_growth,income_group,Lower-middle income,LAO:gdp_growth:2014
+gdp_growth,income_group,Lower-middle income,LAO:gdp_growth:2015
+gdp_growth,income_group,Lower-middle income,LAO:gdp_growth:2016
+gdp_growth,income_group,Lower-middle income,LAO:gdp_growth:2017
+gdp_growth,income_group,Lower-middle income,LAO:gdp_growth:2018
+gdp_growth,income_group,Lower-middle income,LAO:gdp_growth:2019
+gdp_growth,income_group,Lower-middle income,LAO:gdp_growth:2020
+gdp_growth,income_group,Lower-middle income,LAO:gdp_growth:2021
+gdp_growth,income_group,Lower-middle income,LAO:gdp_growth:2022
+gdp_growth,income_group,Lower-middle income,LAO:gdp_growth:2023
+gdp_growth,income_group,Lower-middle income,LAO:gdp_growth:2024
+gdp_growth,income_group,Lower-middle income,MMR:gdp_growth:2010
+gdp_growth,income_group,Lower-middle income,MMR:gdp_growth:2011
+gdp_growth,income_group,Lower-middle income,MMR:gdp_growth:2012
+gdp_growth,income_group,Lower-middle income,MMR:gdp_growth:2013
+gdp_growth,income_group,Lower-middle income,MMR:gdp_growth:2014
+gdp_growth,income_group,Lower-middle income,MMR:gdp_growth:2015
+gdp_growth,income_group,Lower-middle income,MMR:gdp_growth:2016
+gdp_growth,income_group,Lower-middle income,MMR:gdp_growth:2017
+gdp_growth,income_group,Lower-middle income,MMR:gdp_growth:2018
+gdp_growth,income_group,Lower-middle income,MMR:gdp_growth:2019
+gdp_growth,income_group,Lower-middle income,MMR:gdp_growth:2020
+gdp_growth,income_group,Lower-middle income,MMR:gdp_growth:2021
+gdp_growth,income_group,Lower-middle income,MMR:gdp_growth:2022
+gdp_growth,income_group,Lower-middle income,MMR:gdp_growth:2023
+gdp_growth,income_group,Lower-middle income,MMR:gdp_growth:2024
+gdp_growth,income_group,Lower-middle income,PHL:gdp_growth:2010
+gdp_growth,income_group,Lower-middle income,PHL:gdp_growth:2011
+gdp_growth,income_group,Lower-middle income,PHL:gdp_growth:2012
+gdp_growth,income_group,Lower-middle income,PHL:gdp_growth:2013
+gdp_growth,income_group,Lower-middle income,PHL:gdp_growth:2014
+gdp_growth,income_group,Lower-middle income,PHL:gdp_growth:2015
+gdp_growth,income_group,Lower-middle income,PHL:gdp_growth:2016
+gdp_growth,income_group,Lower-middle income,PHL:gdp_growth:2017
+gdp_growth,income_group,Lower-middle income,PHL:gdp_growth:2018
+gdp_growth,income_group,Lower-middle income,PHL:gdp_growth:2019
+gdp_growth,income_group,Lower-middle income,PHL:gdp_growth:2020
+gdp_growth,income_group,Lower-middle income,PHL:gdp_growth:2021
+gdp_growth,income_group,Lower-middle income,PHL:gdp_growth:2022
+gdp_growth,income_group,Lower-middle income,PHL:gdp_growth:2023
+gdp_growth,income_group,Lower-middle income,PHL:gdp_growth:2024
+gdp_growth,income_group,Lower-middle income,VNM:gdp_growth:2010
+gdp_growth,income_group,Lower-middle income,VNM:gdp_growth:2011
+gdp_growth,income_group,Lower-middle income,VNM:gdp_growth:2012
+gdp_growth,income_group,Lower-middle income,VNM:gdp_growth:2013
+gdp_growth,income_group,Lower-middle income,VNM:gdp_growth:2014
+gdp_growth,income_group,Lower-middle income,VNM:gdp_growth:2015
+gdp_growth,income_group,Lower-middle income,VNM:gdp_growth:2016
+gdp_growth,income_group,Lower-middle income,VNM:gdp_growth:2017
+gdp_growth,income_group,Lower-middle income,VNM:gdp_growth:2018
+gdp_growth,income_group,Lower-middle income,VNM:gdp_growth:2019
+gdp_growth,income_group,Lower-middle income,VNM:gdp_growth:2020
+gdp_growth,income_group,Lower-middle income,VNM:gdp_growth:2021
+gdp_growth,income_group,Lower-middle income,VNM:gdp_growth:2022
+gdp_growth,income_group,Lower-middle income,VNM:gdp_growth:2023
+gdp_growth,income_group,Lower-middle income,VNM:gdp_growth:2024
+gdp_growth,country,BRN,BRN:gdp_growth:2010
+gdp_growth,country,BRN,BRN:gdp_growth:2011
+gdp_growth,country,BRN,BRN:gdp_growth:2012
+gdp_growth,country,BRN,BRN:gdp_growth:2013
+gdp_growth,country,BRN,BRN:gdp_growth:2014
+gdp_growth,country,BRN,BRN:gdp_growth:2015
+gdp_growth,country,BRN,BRN:gdp_growth:2016
+gdp_growth,country,BRN,BRN:gdp_growth:2017
+gdp_growth,country,BRN,BRN:gdp_growth:2018
+gdp_growth,country,BRN,BRN:gdp_growth:2019
+gdp_growth,country,BRN,BRN:gdp_growth:2020
+gdp_growth,country,BRN,BRN:gdp_growth:2021
+gdp_growth,country,BRN,BRN:gdp_growth:2022
+gdp_growth,country,BRN,BRN:gdp_growth:2023
+gdp_growth,country,BRN,BRN:gdp_growth:2024
+gdp_growth,country,KHM,KHM:gdp_growth:2010
+gdp_growth,country,KHM,KHM:gdp_growth:2011
+gdp_growth,country,KHM,KHM:gdp_growth:2012
+gdp_growth,country,KHM,KHM:gdp_growth:2013
+gdp_growth,country,KHM,KHM:gdp_growth:2014
+gdp_growth,country,KHM,KHM:gdp_growth:2015
+gdp_growth,country,KHM,KHM:gdp_growth:2016
+gdp_growth,country,KHM,KHM:gdp_growth:2017
+gdp_growth,country,KHM,KHM:gdp_growth:2018
+gdp_growth,country,KHM,KHM:gdp_growth:2019
+gdp_growth,country,KHM,KHM:gdp_growth:2020
+gdp_growth,country,KHM,KHM:gdp_growth:2021
+gdp_growth,country,KHM,KHM:gdp_growth:2022
+gdp_growth,country,KHM,KHM:gdp_growth:2023
+gdp_growth,country,KHM,KHM:gdp_growth:2024
+gdp_growth,country,IDN,IDN:gdp_growth:2010
+gdp_growth,country,IDN,IDN:gdp_growth:2011
+gdp_growth,country,IDN,IDN:gdp_growth:2012
+gdp_growth,country,IDN,IDN:gdp_growth:2013
+gdp_growth,country,IDN,IDN:gdp_growth:2014
+gdp_growth,country,IDN,IDN:gdp_growth:2015
+gdp_growth,country,IDN,IDN:gdp_growth:2016
+gdp_growth,country,IDN,IDN:gdp_growth:2017
+gdp_growth,country,IDN,IDN:gdp_growth:2018
+gdp_growth,country,IDN,IDN:gdp_growth:2019
+gdp_growth,country,IDN,IDN:gdp_growth:2020
+gdp_growth,country,IDN,IDN:gdp_growth:2021
+gdp_growth,country,IDN,IDN:gdp_growth:2022
+gdp_growth,country,IDN,IDN:gdp_growth:2023
+gdp_growth,country,IDN,IDN:gdp_growth:2024
+gdp_growth,country,LAO,LAO:gdp_growth:2010
+gdp_growth,country,LAO,LAO:gdp_growth:2011
+gdp_growth,country,LAO,LAO:gdp_growth:2012
+gdp_growth,country,LAO,LAO:gdp_growth:2013
+gdp_growth,country,LAO,LAO:gdp_growth:2014
+gdp_growth,country,LAO,LAO:gdp_growth:2015
+gdp_growth,country,LAO,LAO:gdp_growth:2016
+gdp_growth,country,LAO,LAO:gdp_growth:2017
+gdp_growth,country,LAO,LAO:gdp_growth:2018
+gdp_growth,country,LAO,LAO:gdp_growth:2019
+gdp_growth,country,LAO,LAO:gdp_growth:2020
+gdp_growth,country,LAO,LAO:gdp_growth:2021
+gdp_growth,country,LAO,LAO:gdp_growth:2022
+gdp_growth,country,LAO,LAO:gdp_growth:2023
+gdp_growth,country,LAO,LAO:gdp_growth:2024
+gdp_growth,country,MYS,MYS:gdp_growth:2010
+gdp_growth,country,MYS,MYS:gdp_growth:2011
+gdp_growth,country,MYS,MYS:gdp_growth:2012
+gdp_growth,country,MYS,MYS:gdp_growth:2013
+gdp_growth,country,MYS,MYS:gdp_growth:2014
+gdp_growth,country,MYS,MYS:gdp_growth:2015
+gdp_growth,country,MYS,MYS:gdp_growth:2016
+gdp_growth,country,MYS,MYS:gdp_growth:2017
+gdp_growth,country,MYS,MYS:gdp_growth:2018
+gdp_growth,country,MYS,MYS:gdp_growth:2019
+gdp_growth,country,MYS,MYS:gdp_growth:2020
+gdp_growth,country,MYS,MYS:gdp_growth:2021
+gdp_growth,country,MYS,MYS:gdp_growth:2022
+gdp_growth,country,MYS,MYS:gdp_growth:2023
+gdp_growth,country,MYS,MYS:gdp_growth:2024
+gdp_growth,country,MMR,MMR:gdp_growth:2010
+gdp_growth,country,MMR,MMR:gdp_growth:2011
+gdp_growth,country,MMR,MMR:gdp_growth:2012
+gdp_growth,country,MMR,MMR:gdp_growth:2013
+gdp_growth,country,MMR,MMR:gdp_growth:2014
+gdp_growth,country,MMR,MMR:gdp_growth:2015
+gdp_growth,country,MMR,MMR:gdp_growth:2016
+gdp_growth,country,MMR,MMR:gdp_growth:2017
+gdp_growth,country,MMR,MMR:gdp_growth:2018
+gdp_growth,country,MMR,MMR:gdp_growth:2019
+gdp_growth,country,MMR,MMR:gdp_growth:2020
+gdp_growth,country,MMR,MMR:gdp_growth:2021
+gdp_growth,country,MMR,MMR:gdp_growth:2022
+gdp_growth,country,MMR,MMR:gdp_growth:2023
+gdp_growth,country,MMR,MMR:gdp_growth:2024
+gdp_growth,country,PHL,PHL:gdp_growth:2010
+gdp_growth,country,PHL,PHL:gdp_growth:2011
+gdp_growth,country,PHL,PHL:gdp_growth:2012
+gdp_growth,country,PHL,PHL:gdp_growth:2013
+gdp_growth,country,PHL,PHL:gdp_growth:2014
+gdp_growth,country,PHL,PHL:gdp_growth:2015
+gdp_growth,country,PHL,PHL:gdp_growth:2016
+gdp_growth,country,PHL,PHL:gdp_growth:2017
+gdp_growth,country,PHL,PHL:gdp_growth:2018
+gdp_growth,country,PHL,PHL:gdp_growth:2019
+gdp_growth,country,PHL,PHL:gdp_growth:2020
+gdp_growth,country,PHL,PHL:gdp_growth:2021
+gdp_growth,country,PHL,PHL:gdp_growth:2022
+gdp_growth,country,PHL,PHL:gdp_growth:2023
+gdp_growth,country,PHL,PHL:gdp_growth:2024
+gdp_growth,country,SGP,SGP:gdp_growth:2010
+gdp_growth,country,SGP,SGP:gdp_growth:2011
+gdp_growth,country,SGP,SGP:gdp_growth:2012
+gdp_growth,country,SGP,SGP:gdp_growth:2013
+gdp_growth,country,SGP,SGP:gdp_growth:2014
+gdp_growth,country,SGP,SGP:gdp_growth:2015
+gdp_growth,country,SGP,SGP:gdp_growth:2016
+gdp_growth,country,SGP,SGP:gdp_growth:2017
+gdp_growth,country,SGP,SGP:gdp_growth:2018
+gdp_growth,country,SGP,SGP:gdp_growth:2019
+gdp_growth,country,SGP,SGP:gdp_growth:2020
+gdp_growth,country,SGP,SGP:gdp_growth:2021
+gdp_growth,country,SGP,SGP:gdp_growth:2022
+gdp_growth,country,SGP,SGP:gdp_growth:2023
+gdp_growth,country,SGP,SGP:gdp_growth:2024
+gdp_growth,country,THA,THA:gdp_growth:2010
+gdp_growth,country,THA,THA:gdp_growth:2011
+gdp_growth,country,THA,THA:gdp_growth:2012
+gdp_growth,country,THA,THA:gdp_growth:2013
+gdp_growth,country,THA,THA:gdp_growth:2014
+gdp_growth,country,THA,THA:gdp_growth:2015
+gdp_growth,country,THA,THA:gdp_growth:2016
+gdp_growth,country,THA,THA:gdp_growth:2017
+gdp_growth,country,THA,THA:gdp_growth:2018
+gdp_growth,country,THA,THA:gdp_growth:2019
+gdp_growth,country,THA,THA:gdp_growth:2020
+gdp_growth,country,THA,THA:gdp_growth:2021
+gdp_growth,country,THA,THA:gdp_growth:2022
+gdp_growth,country,THA,THA:gdp_growth:2023
+gdp_growth,country,THA,THA:gdp_growth:2024
+gdp_growth,country,VNM,VNM:gdp_growth:2010
+gdp_growth,country,VNM,VNM:gdp_growth:2011
+gdp_growth,country,VNM,VNM:gdp_growth:2012
+gdp_growth,country,VNM,VNM:gdp_growth:2013
+gdp_growth,country,VNM,VNM:gdp_growth:2014
+gdp_growth,country,VNM,VNM:gdp_growth:2015
+gdp_growth,country,VNM,VNM:gdp_growth:2016
+gdp_growth,country,VNM,VNM:gdp_growth:2017
+gdp_growth,country,VNM,VNM:gdp_growth:2018
+gdp_growth,country,VNM,VNM:gdp_growth:2019
+gdp_growth,country,VNM,VNM:gdp_growth:2020
+gdp_growth,country,VNM,VNM:gdp_growth:2021
+gdp_growth,country,VNM,VNM:gdp_growth:2022
+gdp_growth,country,VNM,VNM:gdp_growth:2023
+gdp_growth,country,VNM,VNM:gdp_growth:2024
+inflation,regional,ASEAN-10,BRN:inflation:2010
+inflation,regional,ASEAN-10,BRN:inflation:2011
+inflation,regional,ASEAN-10,BRN:inflation:2012
+inflation,regional,ASEAN-10,BRN:inflation:2013
+inflation,regional,ASEAN-10,BRN:inflation:2014
+inflation,regional,ASEAN-10,BRN:inflation:2015
+inflation,regional,ASEAN-10,BRN:inflation:2016
+inflation,regional,ASEAN-10,BRN:inflation:2017
+inflation,regional,ASEAN-10,BRN:inflation:2018
+inflation,regional,ASEAN-10,BRN:inflation:2019
+inflation,regional,ASEAN-10,BRN:inflation:2020
+inflation,regional,ASEAN-10,BRN:inflation:2021
+inflation,regional,ASEAN-10,BRN:inflation:2022
+inflation,regional,ASEAN-10,BRN:inflation:2023
+inflation,regional,ASEAN-10,BRN:inflation:2024
+inflation,regional,ASEAN-10,IDN:inflation:2010
+inflation,regional,ASEAN-10,IDN:inflation:2011
+inflation,regional,ASEAN-10,IDN:inflation:2012
+inflation,regional,ASEAN-10,IDN:inflation:2013
+inflation,regional,ASEAN-10,IDN:inflation:2014
+inflation,regional,ASEAN-10,IDN:inflation:2015
+inflation,regional,ASEAN-10,IDN:inflation:2016
+inflation,regional,ASEAN-10,IDN:inflation:2017
+inflation,regional,ASEAN-10,IDN:inflation:2018
+inflation,regional,ASEAN-10,IDN:inflation:2019
+inflation,regional,ASEAN-10,IDN:inflation:2020
+inflation,regional,ASEAN-10,IDN:inflation:2021
+inflation,regional,ASEAN-10,IDN:inflation:2022
+inflation,regional,ASEAN-10,IDN:inflation:2023
+inflation,regional,ASEAN-10,IDN:inflation:2024
+inflation,regional,ASEAN-10,KHM:inflation:2010
+inflation,regional,ASEAN-10,KHM:inflation:2011
+inflation,regional,ASEAN-10,KHM:inflation:2012
+inflation,regional,ASEAN-10,KHM:inflation:2013
+inflation,regional,ASEAN-10,KHM:inflation:2014
+inflation,regional,ASEAN-10,KHM:inflation:2015
+inflation,regional,ASEAN-10,KHM:inflation:2016
+inflation,regional,ASEAN-10,KHM:inflation:2017
+inflation,regional,ASEAN-10,KHM:inflation:2018
+inflation,regional,ASEAN-10,KHM:inflation:2019
+inflation,regional,ASEAN-10,KHM:inflation:2020
+inflation,regional,ASEAN-10,KHM:inflation:2021
+inflation,regional,ASEAN-10,KHM:inflation:2022
+inflation,regional,ASEAN-10,KHM:inflation:2023
+inflation,regional,ASEAN-10,KHM:inflation:2024
+inflation,regional,ASEAN-10,LAO:inflation:2010
+inflation,regional,ASEAN-10,LAO:inflation:2011
+inflation,regional,ASEAN-10,LAO:inflation:2012
+inflation,regional,ASEAN-10,LAO:inflation:2013
+inflation,regional,ASEAN-10,LAO:inflation:2014
+inflation,regional,ASEAN-10,LAO:inflation:2015
+inflation,regional,ASEAN-10,LAO:inflation:2016
+inflation,regional,ASEAN-10,LAO:inflation:2017
+inflation,regional,ASEAN-10,LAO:inflation:2018
+inflation,regional,ASEAN-10,LAO:inflation:2019
+inflation,regional,ASEAN-10,LAO:inflation:2020
+inflation,regional,ASEAN-10,LAO:inflation:2021
+inflation,regional,ASEAN-10,LAO:inflation:2022
+inflation,regional,ASEAN-10,LAO:inflation:2023
+inflation,regional,ASEAN-10,LAO:inflation:2024
+inflation,regional,ASEAN-10,MMR:inflation:2010
+inflation,regional,ASEAN-10,MMR:inflation:2011
+inflation,regional,ASEAN-10,MMR:inflation:2012
+inflation,regional,ASEAN-10,MMR:inflation:2013
+inflation,regional,ASEAN-10,MMR:inflation:2014
+inflation,regional,ASEAN-10,MMR:inflation:2015
+inflation,regional,ASEAN-10,MMR:inflation:2016
+inflation,regional,ASEAN-10,MMR:inflation:2017
+inflation,regional,ASEAN-10,MMR:inflation:2018
+inflation,regional,ASEAN-10,MMR:inflation:2019
+inflation,regional,ASEAN-10,MYS:inflation:2010
+inflation,regional,ASEAN-10,MYS:inflation:2011
+inflation,regional,ASEAN-10,MYS:inflation:2012
+inflation,regional,ASEAN-10,MYS:inflation:2013
+inflation,regional,ASEAN-10,MYS:inflation:2014
+inflation,regional,ASEAN-10,MYS:inflation:2015
+inflation,regional,ASEAN-10,MYS:inflation:2016
+inflation,regional,ASEAN-10,MYS:inflation:2017
+inflation,regional,ASEAN-10,MYS:inflation:2018
+inflation,regional,ASEAN-10,MYS:inflation:2019
+inflation,regional,ASEAN-10,MYS:inflation:2020
+inflation,regional,ASEAN-10,MYS:inflation:2021
+inflation,regional,ASEAN-10,MYS:inflation:2022
+inflation,regional,ASEAN-10,MYS:inflation:2023
+inflation,regional,ASEAN-10,MYS:inflation:2024
+inflation,regional,ASEAN-10,PHL:inflation:2010
+inflation,regional,ASEAN-10,PHL:inflation:2011
+inflation,regional,ASEAN-10,PHL:inflation:2012
+inflation,regional,ASEAN-10,PHL:inflation:2013
+inflation,regional,ASEAN-10,PHL:inflation:2014
+inflation,regional,ASEAN-10,PHL:inflation:2015
+inflation,regional,ASEAN-10,PHL:inflation:2016
+inflation,regional,ASEAN-10,PHL:inflation:2017
+inflation,regional,ASEAN-10,PHL:inflation:2018
+inflation,regional,ASEAN-10,PHL:inflation:2019
+inflation,regional,ASEAN-10,PHL:inflation:2020
+inflation,regional,ASEAN-10,PHL:inflation:2021
+inflation,regional,ASEAN-10,PHL:inflation:2022
+inflation,regional,ASEAN-10,PHL:inflation:2023
+inflation,regional,ASEAN-10,PHL:inflation:2024
+inflation,regional,ASEAN-10,SGP:inflation:2010
+inflation,regional,ASEAN-10,SGP:inflation:2011
+inflation,regional,ASEAN-10,SGP:inflation:2012
+inflation,regional,ASEAN-10,SGP:inflation:2013
+inflation,regional,ASEAN-10,SGP:inflation:2014
+inflation,regional,ASEAN-10,SGP:inflation:2015
+inflation,regional,ASEAN-10,SGP:inflation:2016
+inflation,regional,ASEAN-10,SGP:inflation:2017
+inflation,regional,ASEAN-10,SGP:inflation:2018
+inflation,regional,ASEAN-10,SGP:inflation:2019
+inflation,regional,ASEAN-10,SGP:inflation:2020
+inflation,regional,ASEAN-10,SGP:inflation:2021
+inflation,regional,ASEAN-10,SGP:inflation:2022
+inflation,regional,ASEAN-10,SGP:inflation:2023
+inflation,regional,ASEAN-10,SGP:inflation:2024
+inflation,regional,ASEAN-10,THA:inflation:2010
+inflation,regional,ASEAN-10,THA:inflation:2011
+inflation,regional,ASEAN-10,THA:inflation:2012
+inflation,regional,ASEAN-10,THA:inflation:2013
+inflation,regional,ASEAN-10,THA:inflation:2014
+inflation,regional,ASEAN-10,THA:inflation:2015
+inflation,regional,ASEAN-10,THA:inflation:2016
+inflation,regional,ASEAN-10,THA:inflation:2017
+inflation,regional,ASEAN-10,THA:inflation:2018
+inflation,regional,ASEAN-10,THA:inflation:2019
+inflation,regional,ASEAN-10,THA:inflation:2020
+inflation,regional,ASEAN-10,THA:inflation:2021
+inflation,regional,ASEAN-10,THA:inflation:2022
+inflation,regional,ASEAN-10,THA:inflation:2023
+inflation,regional,ASEAN-10,THA:inflation:2024
+inflation,regional,ASEAN-10,VNM:inflation:2010
+inflation,regional,ASEAN-10,VNM:inflation:2011
+inflation,regional,ASEAN-10,VNM:inflation:2012
+inflation,regional,ASEAN-10,VNM:inflation:2013
+inflation,regional,ASEAN-10,VNM:inflation:2014
+inflation,regional,ASEAN-10,VNM:inflation:2015
+inflation,regional,ASEAN-10,VNM:inflation:2016
+inflation,regional,ASEAN-10,VNM:inflation:2017
+inflation,regional,ASEAN-10,VNM:inflation:2018
+inflation,regional,ASEAN-10,VNM:inflation:2019
+inflation,regional,ASEAN-10,VNM:inflation:2020
+inflation,regional,ASEAN-10,VNM:inflation:2021
+inflation,regional,ASEAN-10,VNM:inflation:2022
+inflation,regional,ASEAN-10,VNM:inflation:2023
+inflation,regional,ASEAN-10,VNM:inflation:2024
+inflation,income_group,High income,BRN:inflation:2010
+inflation,income_group,High income,BRN:inflation:2011
+inflation,income_group,High income,BRN:inflation:2012
+inflation,income_group,High income,BRN:inflation:2013
+inflation,income_group,High income,BRN:inflation:2014
+inflation,income_group,High income,BRN:inflation:2015
+inflation,income_group,High income,BRN:inflation:2016
+inflation,income_group,High income,BRN:inflation:2017
+inflation,income_group,High income,BRN:inflation:2018
+inflation,income_group,High income,BRN:inflation:2019
+inflation,income_group,High income,BRN:inflation:2020
+inflation,income_group,High income,BRN:inflation:2021
+inflation,income_group,High income,BRN:inflation:2022
+inflation,income_group,High income,BRN:inflation:2023
+inflation,income_group,High income,BRN:inflation:2024
+inflation,income_group,High income,SGP:inflation:2010
+inflation,income_group,High income,SGP:inflation:2011
+inflation,income_group,High income,SGP:inflation:2012
+inflation,income_group,High income,SGP:inflation:2013
+inflation,income_group,High income,SGP:inflation:2014
+inflation,income_group,High income,SGP:inflation:2015
+inflation,income_group,High income,SGP:inflation:2016
+inflation,income_group,High income,SGP:inflation:2017
+inflation,income_group,High income,SGP:inflation:2018
+inflation,income_group,High income,SGP:inflation:2019
+inflation,income_group,High income,SGP:inflation:2020
+inflation,income_group,High income,SGP:inflation:2021
+inflation,income_group,High income,SGP:inflation:2022
+inflation,income_group,High income,SGP:inflation:2023
+inflation,income_group,High income,SGP:inflation:2024
+inflation,income_group,Upper-middle income,IDN:inflation:2010
+inflation,income_group,Upper-middle income,IDN:inflation:2011
+inflation,income_group,Upper-middle income,IDN:inflation:2012
+inflation,income_group,Upper-middle income,IDN:inflation:2013
+inflation,income_group,Upper-middle income,IDN:inflation:2014
+inflation,income_group,Upper-middle income,IDN:inflation:2015
+inflation,income_group,Upper-middle income,IDN:inflation:2016
+inflation,income_group,Upper-middle income,IDN:inflation:2017
+inflation,income_group,Upper-middle income,IDN:inflation:2018
+inflation,income_group,Upper-middle income,IDN:inflation:2019
+inflation,income_group,Upper-middle income,IDN:inflation:2020
+inflation,income_group,Upper-middle income,IDN:inflation:2021
+inflation,income_group,Upper-middle income,IDN:inflation:2022
+inflation,income_group,Upper-middle income,IDN:inflation:2023
+inflation,income_group,Upper-middle income,IDN:inflation:2024
+inflation,income_group,Upper-middle income,MYS:inflation:2010
+inflation,income_group,Upper-middle income,MYS:inflation:2011
+inflation,income_group,Upper-middle income,MYS:inflation:2012
+inflation,income_group,Upper-middle income,MYS:inflation:2013
+inflation,income_group,Upper-middle income,MYS:inflation:2014
+inflation,income_group,Upper-middle income,MYS:inflation:2015
+inflation,income_group,Upper-middle income,MYS:inflation:2016
+inflation,income_group,Upper-middle income,MYS:inflation:2017
+inflation,income_group,Upper-middle income,MYS:inflation:2018
+inflation,income_group,Upper-middle income,MYS:inflation:2019
+inflation,income_group,Upper-middle income,MYS:inflation:2020
+inflation,income_group,Upper-middle income,MYS:inflation:2021
+inflation,income_group,Upper-middle income,MYS:inflation:2022
+inflation,income_group,Upper-middle income,MYS:inflation:2023
+inflation,income_group,Upper-middle income,MYS:inflation:2024
+inflation,income_group,Upper-middle income,THA:inflation:2010
+inflation,income_group,Upper-middle income,THA:inflation:2011
+inflation,income_group,Upper-middle income,THA:inflation:2012
+inflation,income_group,Upper-middle income,THA:inflation:2013
+inflation,income_group,Upper-middle income,THA:inflation:2014
+inflation,income_group,Upper-middle income,THA:inflation:2015
+inflation,income_group,Upper-middle income,THA:inflation:2016
+inflation,income_group,Upper-middle income,THA:inflation:2017
+inflation,income_group,Upper-middle income,THA:inflation:2018
+inflation,income_group,Upper-middle income,THA:inflation:2019
+inflation,income_group,Upper-middle income,THA:inflation:2020
+inflation,income_group,Upper-middle income,THA:inflation:2021
+inflation,income_group,Upper-middle income,THA:inflation:2022
+inflation,income_group,Upper-middle income,THA:inflation:2023
+inflation,income_group,Upper-middle income,THA:inflation:2024
+inflation,income_group,Lower-middle income,KHM:inflation:2010
+inflation,income_group,Lower-middle income,KHM:inflation:2011
+inflation,income_group,Lower-middle income,KHM:inflation:2012
+inflation,income_group,Lower-middle income,KHM:inflation:2013
+inflation,income_group,Lower-middle income,KHM:inflation:2014
+inflation,income_group,Lower-middle income,KHM:inflation:2015
+inflation,income_group,Lower-middle income,KHM:inflation:2016
+inflation,income_group,Lower-middle income,KHM:inflation:2017
+inflation,income_group,Lower-middle income,KHM:inflation:2018
+inflation,income_group,Lower-middle income,KHM:inflation:2019
+inflation,income_group,Lower-middle income,KHM:inflation:2020
+inflation,income_group,Lower-middle income,KHM:inflation:2021
+inflation,income_group,Lower-middle income,KHM:inflation:2022
+inflation,income_group,Lower-middle income,KHM:inflation:2023
+inflation,income_group,Lower-middle income,KHM:inflation:2024
+inflation,income_group,Lower-middle income,LAO:inflation:2010
+inflation,income_group,Lower-middle income,LAO:inflation:2011
+inflation,income_group,Lower-middle income,LAO:inflation:2012
+inflation,income_group,Lower-middle income,LAO:inflation:2013
+inflation,income_group,Lower-middle income,LAO:inflation:2014
+inflation,income_group,Lower-middle income,LAO:inflation:2015
+inflation,income_group,Lower-middle income,LAO:inflation:2016
+inflation,income_group,Lower-middle income,LAO:inflation:2017
+inflation,income_group,Lower-middle income,LAO:inflation:2018
+inflation,income_group,Lower-middle income,LAO:inflation:2019
+inflation,income_group,Lower-middle income,LAO:inflation:2020
+inflation,income_group,Lower-middle income,LAO:inflation:2021
+inflation,income_group,Lower-middle income,LAO:inflation:2022
+inflation,income_group,Lower-middle income,LAO:inflation:2023
+inflation,income_group,Lower-middle income,LAO:inflation:2024
+inflation,income_group,Lower-middle income,MMR:inflation:2010
+inflation,income_group,Lower-middle income,MMR:inflation:2011
+inflation,income_group,Lower-middle income,MMR:inflation:2012
+inflation,income_group,Lower-middle income,MMR:inflation:2013
+inflation,income_group,Lower-middle income,MMR:inflation:2014
+inflation,income_group,Lower-middle income,MMR:inflation:2015
+inflation,income_group,Lower-middle income,MMR:inflation:2016
+inflation,income_group,Lower-middle income,MMR:inflation:2017
+inflation,income_group,Lower-middle income,MMR:inflation:2018
+inflation,income_group,Lower-middle income,MMR:inflation:2019
+inflation,income_group,Lower-middle income,PHL:inflation:2010
+inflation,income_group,Lower-middle income,PHL:inflation:2011
+inflation,income_group,Lower-middle income,PHL:inflation:2012
+inflation,income_group,Lower-middle income,PHL:inflation:2013
+inflation,income_group,Lower-middle income,PHL:inflation:2014
+inflation,income_group,Lower-middle income,PHL:inflation:2015
+inflation,income_group,Lower-middle income,PHL:inflation:2016
+inflation,income_group,Lower-middle income,PHL:inflation:2017
+inflation,income_group,Lower-middle income,PHL:inflation:2018
+inflation,income_group,Lower-middle income,PHL:inflation:2019
+inflation,income_group,Lower-middle income,PHL:inflation:2020
+inflation,income_group,Lower-middle income,PHL:inflation:2021
+inflation,income_group,Lower-middle income,PHL:inflation:2022
+inflation,income_group,Lower-middle income,PHL:inflation:2023
+inflation,income_group,Lower-middle income,PHL:inflation:2024
+inflation,income_group,Lower-middle income,VNM:inflation:2010
+inflation,income_group,Lower-middle income,VNM:inflation:2011
+inflation,income_group,Lower-middle income,VNM:inflation:2012
+inflation,income_group,Lower-middle income,VNM:inflation:2013
+inflation,income_group,Lower-middle income,VNM:inflation:2014
+inflation,income_group,Lower-middle income,VNM:inflation:2015
+inflation,income_group,Lower-middle income,VNM:inflation:2016
+inflation,income_group,Lower-middle income,VNM:inflation:2017
+inflation,income_group,Lower-middle income,VNM:inflation:2018
+inflation,income_group,Lower-middle income,VNM:inflation:2019
+inflation,income_group,Lower-middle income,VNM:inflation:2020
+inflation,income_group,Lower-middle income,VNM:inflation:2021
+inflation,income_group,Lower-middle income,VNM:inflation:2022
+inflation,income_group,Lower-middle income,VNM:inflation:2023
+inflation,income_group,Lower-middle income,VNM:inflation:2024
+inflation,country,BRN,BRN:inflation:2010
+inflation,country,BRN,BRN:inflation:2011
+inflation,country,BRN,BRN:inflation:2012
+inflation,country,BRN,BRN:inflation:2013
+inflation,country,BRN,BRN:inflation:2014
+inflation,country,BRN,BRN:inflation:2015
+inflation,country,BRN,BRN:inflation:2016
+inflation,country,BRN,BRN:inflation:2017
+inflation,country,BRN,BRN:inflation:2018
+inflation,country,BRN,BRN:inflation:2019
+inflation,country,BRN,BRN:inflation:2020
+inflation,country,BRN,BRN:inflation:2021
+inflation,country,BRN,BRN:inflation:2022
+inflation,country,BRN,BRN:inflation:2023
+inflation,country,BRN,BRN:inflation:2024
+inflation,country,KHM,KHM:inflation:2010
+inflation,country,KHM,KHM:inflation:2011
+inflation,country,KHM,KHM:inflation:2012
+inflation,country,KHM,KHM:inflation:2013
+inflation,country,KHM,KHM:inflation:2014
+inflation,country,KHM,KHM:inflation:2015
+inflation,country,KHM,KHM:inflation:2016
+inflation,country,KHM,KHM:inflation:2017
+inflation,country,KHM,KHM:inflation:2018
+inflation,country,KHM,KHM:inflation:2019
+inflation,country,KHM,KHM:inflation:2020
+inflation,country,KHM,KHM:inflation:2021
+inflation,country,KHM,KHM:inflation:2022
+inflation,country,KHM,KHM:inflation:2023
+inflation,country,KHM,KHM:inflation:2024
+inflation,country,IDN,IDN:inflation:2010
+inflation,country,IDN,IDN:inflation:2011
+inflation,country,IDN,IDN:inflation:2012
+inflation,country,IDN,IDN:inflation:2013
+inflation,country,IDN,IDN:inflation:2014
+inflation,country,IDN,IDN:inflation:2015
+inflation,country,IDN,IDN:inflation:2016
+inflation,country,IDN,IDN:inflation:2017
+inflation,country,IDN,IDN:inflation:2018
+inflation,country,IDN,IDN:inflation:2019
+inflation,country,IDN,IDN:inflation:2020
+inflation,country,IDN,IDN:inflation:2021
+inflation,country,IDN,IDN:inflation:2022
+inflation,country,IDN,IDN:inflation:2023
+inflation,country,IDN,IDN:inflation:2024
+inflation,country,LAO,LAO:inflation:2010
+inflation,country,LAO,LAO:inflation:2011
+inflation,country,LAO,LAO:inflation:2012
+inflation,country,LAO,LAO:inflation:2013
+inflation,country,LAO,LAO:inflation:2014
+inflation,country,LAO,LAO:inflation:2015
+inflation,country,LAO,LAO:inflation:2016
+inflation,country,LAO,LAO:inflation:2017
+inflation,country,LAO,LAO:inflation:2018
+inflation,country,LAO,LAO:inflation:2019
+inflation,country,LAO,LAO:inflation:2020
+inflation,country,LAO,LAO:inflation:2021
+inflation,country,LAO,LAO:inflation:2022
+inflation,country,LAO,LAO:inflation:2023
+inflation,country,LAO,LAO:inflation:2024
+inflation,country,MYS,MYS:inflation:2010
+inflation,country,MYS,MYS:inflation:2011
+inflation,country,MYS,MYS:inflation:2012
+inflation,country,MYS,MYS:inflation:2013
+inflation,country,MYS,MYS:inflation:2014
+inflation,country,MYS,MYS:inflation:2015
+inflation,country,MYS,MYS:inflation:2016
+inflation,country,MYS,MYS:inflation:2017
+inflation,country,MYS,MYS:inflation:2018
+inflation,country,MYS,MYS:inflation:2019
+inflation,country,MYS,MYS:inflation:2020
+inflation,country,MYS,MYS:inflation:2021
+inflation,country,MYS,MYS:inflation:2022
+inflation,country,MYS,MYS:inflation:2023
+inflation,country,MYS,MYS:inflation:2024
+inflation,country,MMR,MMR:inflation:2010
+inflation,country,MMR,MMR:inflation:2011
+inflation,country,MMR,MMR:inflation:2012
+inflation,country,MMR,MMR:inflation:2013
+inflation,country,MMR,MMR:inflation:2014
+inflation,country,MMR,MMR:inflation:2015
+inflation,country,MMR,MMR:inflation:2016
+inflation,country,MMR,MMR:inflation:2017
+inflation,country,MMR,MMR:inflation:2018
+inflation,country,MMR,MMR:inflation:2019
+inflation,country,PHL,PHL:inflation:2010
+inflation,country,PHL,PHL:inflation:2011
+inflation,country,PHL,PHL:inflation:2012
+inflation,country,PHL,PHL:inflation:2013
+inflation,country,PHL,PHL:inflation:2014
+inflation,country,PHL,PHL:inflation:2015
+inflation,country,PHL,PHL:inflation:2016
+inflation,country,PHL,PHL:inflation:2017
+inflation,country,PHL,PHL:inflation:2018
+inflation,country,PHL,PHL:inflation:2019
+inflation,country,PHL,PHL:inflation:2020
+inflation,country,PHL,PHL:inflation:2021
+inflation,country,PHL,PHL:inflation:2022
+inflation,country,PHL,PHL:inflation:2023
+inflation,country,PHL,PHL:inflation:2024
+inflation,country,SGP,SGP:inflation:2010
+inflation,country,SGP,SGP:inflation:2011
+inflation,country,SGP,SGP:inflation:2012
+inflation,country,SGP,SGP:inflation:2013
+inflation,country,SGP,SGP:inflation:2014
+inflation,country,SGP,SGP:inflation:2015
+inflation,country,SGP,SGP:inflation:2016
+inflation,country,SGP,SGP:inflation:2017
+inflation,country,SGP,SGP:inflation:2018
+inflation,country,SGP,SGP:inflation:2019
+inflation,country,SGP,SGP:inflation:2020
+inflation,country,SGP,SGP:inflation:2021
+inflation,country,SGP,SGP:inflation:2022
+inflation,country,SGP,SGP:inflation:2023
+inflation,country,SGP,SGP:inflation:2024
+inflation,country,THA,THA:inflation:2010
+inflation,country,THA,THA:inflation:2011
+inflation,country,THA,THA:inflation:2012
+inflation,country,THA,THA:inflation:2013
+inflation,country,THA,THA:inflation:2014
+inflation,country,THA,THA:inflation:2015
+inflation,country,THA,THA:inflation:2016
+inflation,country,THA,THA:inflation:2017
+inflation,country,THA,THA:inflation:2018
+inflation,country,THA,THA:inflation:2019
+inflation,country,THA,THA:inflation:2020
+inflation,country,THA,THA:inflation:2021
+inflation,country,THA,THA:inflation:2022
+inflation,country,THA,THA:inflation:2023
+inflation,country,THA,THA:inflation:2024
+inflation,country,VNM,VNM:inflation:2010
+inflation,country,VNM,VNM:inflation:2011
+inflation,country,VNM,VNM:inflation:2012
+inflation,country,VNM,VNM:inflation:2013
+inflation,country,VNM,VNM:inflation:2014
+inflation,country,VNM,VNM:inflation:2015
+inflation,country,VNM,VNM:inflation:2016
+inflation,country,VNM,VNM:inflation:2017
+inflation,country,VNM,VNM:inflation:2018
+inflation,country,VNM,VNM:inflation:2019
+inflation,country,VNM,VNM:inflation:2020
+inflation,country,VNM,VNM:inflation:2021
+inflation,country,VNM,VNM:inflation:2022
+inflation,country,VNM,VNM:inflation:2023
+inflation,country,VNM,VNM:inflation:2024

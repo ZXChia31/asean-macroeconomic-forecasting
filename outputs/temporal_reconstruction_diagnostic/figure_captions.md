@@ -1,0 +1,3 @@
+Figure 14.1. Malaysia, first complete nonconstant interval ending in 2010–2024 for each target (GDP growth 2009–2010; Inflation 2009–2010). CF and LI preserve identical observed annual anchors but distribute the change differently. Errors are retrospective synthetic one-week-ahead persistence errors, not observed weekly forecast errors.
+
+Figure 14.2. Country-level retrospective synthetic one-week-ahead persistence RMSE on complete matched annual-anchor intervals, 1990–2024. CF and LI are scored on identical transitions. Differences reflect deterministic reconstruction and must not be interpreted as genuine weekly economic forecasting skill.

@@ -1,0 +1,5 @@
+target,representation,weekly_transitions,input_later_anchor_numeric,input_later_anchor_support,target_later_anchor_numeric,target_later_anchor_support
+gdp_growth,carry_forward,17740,0,17400,340,17740
+gdp_growth,linear_interpolation,17740,17400,17400,17740,17740
+inflation,carry_forward,16906,0,16582,324,16906
+inflation,linear_interpolation,16906,16582,16582,16906,16906

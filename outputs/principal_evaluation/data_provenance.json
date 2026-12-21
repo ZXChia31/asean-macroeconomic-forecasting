@@ -1,0 +1,79 @@
+{
+  "schema": "FYP2_PRINCIPAL_EVALUATION",
+  "evaluation_id": "4c82a08cddbb5e2efcf5269396f6debf37e5d7b227ced006263cb0ef32e234aa",
+  "revision": "principal_evaluation_v2_registry_reconciled",
+  "principal_run_id": "944395d5da85a8021765e8e67e7f7ee3364b8db6896f02d329398ec0ba963657",
+  "principal_manifest_sha256": "802381abf2888d307ac2ba72674f207ac755c4b78a2354b483b111bb06ac7d54",
+  "notebook_source_sha256": "ffa95ccd9095e0a6a44eb17facb74a30ce69307f174df371bd7e81c54e72d8ea",
+  "protocol_sha256": "079d894b48d745a31723bb0aa22d7c6eb42b824a0a4bc38aaee549dc7e0de8db",
+  "inference": {
+    "mode": "descriptive_only",
+    "formal_tests_performed": false,
+    "holm_applied": false,
+    "reason": "At most 15 annual losses; dependence and stationarity assumptions and long-run variance reliability are not independently established."
+  },
+  "python": "3.12.10",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "matplotlib": "3.10.9"
+  },
+  "created_utc": "2026-12-17T10:12:04.639644+00:00",
+  "notebook_path": "notebooks/13_principal_evaluation.ipynb",
+  "source_sha256": "f59d1d3ddef0153cf0e21efeabcce62f6109059ae968c7928761a90cab50fce7",
+  "policy": "reference_year_constrained_retrospective",
+  "principal_outcomes_scored": true,
+  "principal_forecasts_modified": false,
+  "principal_hyperparameter_reselection": false,
+  "principal_target_years": [
+    2010,
+    2024
+  ],
+  "principal_configuration_count_per_target": 20,
+  "metric_weighting": "equal annual years; equal eligible countries within each year",
+  "observed_outcomes": {
+    "gdp_growth": 150,
+    "inflation": 145
+  },
+  "scorable_forecast_slots": 5900,
+  "primary_comparison_family_per_target": 6,
+  "comparison_count_per_target": 61,
+  "historical_publication_availability_verified": false,
+  "imf_benchmark_performed": false,
+  "synthetic_weekly_diagnostic_performed": false,
+  "input_manifest": "outputs/principal_forecasts/data_provenance.json",
+  "input_files": {
+    "data/processed/annual/annual_targets.csv": "eb0e9def826a7426a558143fc7d7eab441326032cece2124af36c0b015bdfed9",
+    "data/raw/wdi/api_snapshot/asean10_wdi_annual_1990_2024.csv": "f59d1d3ddef0153cf0e21efeabcce62f6109059ae968c7928761a90cab50fce7",
+    "data/processed/experimental_design/chronological_partitions.csv": "b250d32f7d19f7a6ba99136517b969f6a70740cf26d7e57ef42f35532bad5d26"
+  },
+  "rows": {
+    "configuration_metrics.csv": 600,
+    "common_support_membership.csv": 885,
+    "comparison_protocol.csv": 61,
+    "paired_comparisons.csv": 122,
+    "paired_annual_losses.csv": 1830,
+    "leave_one_year_out.csv": 1830,
+    "paired_support_membership.csv": 17995,
+    "learned_fit_complexity.csv": 18,
+    "scored_forecasts.csv": 6000,
+    "missing_observed_outcomes.csv": 5
+  },
+  "files": {
+    "common_support_membership.csv": "7391468cc68306da6817cc34c460fa6fef5aa16d17a4a9ec8bc5bb2163d0270f",
+    "comparison_protocol.csv": "177eae924f462099c9e8a6a19aaf939462c0fe5873a641c68fce4c26b875449d",
+    "configuration_metrics.csv": "b9e23e1626c17f091ca9dbe879585417498154d9980edb111e03793f9418cf91",
+    "figure_13_01_common_support_rmse.pdf": "684453195507eb96d61b6a8ad9951dbaa73ca0921dfaa0bf3a01a8106acfbddb",
+    "figure_13_01_common_support_rmse.png": "54414cf27037356125f7ff04897b1c58851779a87b0b4ececc4082e998583605",
+    "figure_13_02_annual_li_cf_loss.pdf": "309721a8fc3d6821e6dfad34fbb29e8214fa62a3f1d81c3a047d64995e912ece",
+    "figure_13_02_annual_li_cf_loss.png": "b86103de0f3c2b23b59c43c44c09e5c94936bc69cf83ad2e40eaafa13306deab",
+    "figure_captions.md": "26b483c81eb6ede564ee71b02f4d7a651a9e8b0cb19d6fb1e4b9dc1e8ee4b1cb",
+    "learned_fit_complexity.csv": "343184a29cca1bc9729239b4cb3cc884799dd567627ac8437d6d1ef92ff228c4",
+    "leave_one_year_out.csv": "5516ed97ef8fa59c0e8566aa100aacb64e52bdce7999ee852cc105e83fc5cb7b",
+    "missing_observed_outcomes.csv": "dd6fb6b7f079667f02729f8db65a01d18ce5b2b7e5bf29975f2478cca5e3cb43",
+    "paired_annual_losses.csv": "3fed8dd0b31fdeaae595bad0bb61efd28a516cd2227509cdc670d517fa293a2a",
+    "paired_comparisons.csv": "b0091c45a6630e5a56d18ea8935d66a87f8b8e994ad2c2e392f3683f6939d5c5",
+    "paired_support_membership.csv": "03ae7e1c4c0023b08c8193cb8f4c6ed3693a6293949af6036dd59e9603012b83",
+    "scored_forecasts.csv": "5b10d39932b93ebd484db34cfe1435ec8396a2823546b9e8f413b805c89722f7"
+  }
+}

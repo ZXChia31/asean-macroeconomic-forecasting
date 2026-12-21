@@ -1,0 +1,19 @@
+model,target,representation,n_fits,median_fitting_examples,median_early_stop_examples,iteration_unit,median_selected_iterations,median_trained_iterations,median_recorded_seconds,sum_recorded_seconds,median_trainable_parameters,timing_definition
+xgboost,gdp_growth,annual,15,180,10,boosting rounds,33,53,2.1795452979999936,42.769832542001268,,Notebook 12 backend-specific fitting and prediction interval; excludes some orchestration overhead
+xgboost,gdp_growth,carry_forward,15,180,10,boosting rounds,43,63,0.58236816299995553,9.5956665000014709,,Notebook 12 backend-specific fitting and prediction interval; excludes some orchestration overhead
+xgboost,gdp_growth,linear_interpolation,15,180,10,boosting rounds,33,53,0.31945226500010904,5.5694776240011379,,Notebook 12 backend-specific fitting and prediction interval; excludes some orchestration overhead
+xgboost,inflation,annual,15,180,10,boosting rounds,240,260,0.82489218099999562,11.379818622002176,,Notebook 12 backend-specific fitting and prediction interval; excludes some orchestration overhead
+xgboost,inflation,carry_forward,15,180,10,boosting rounds,248,250,2.298300012000027,32.877612121001221,,Notebook 12 backend-specific fitting and prediction interval; excludes some orchestration overhead
+xgboost,inflation,linear_interpolation,15,180,10,boosting rounds,242,250,2.3451999310000247,30.318803611000249,,Notebook 12 backend-specific fitting and prediction interval; excludes some orchestration overhead
+lstm,gdp_growth,annual,15,180,10,epochs,32,52,20.589630822999879,327.46371096899884,22593,Notebook 12 backend-specific fitting and prediction interval; excludes some orchestration overhead
+lstm,gdp_growth,carry_forward,15,180,10,epochs,36,56,39.56634368899995,716.26222376800024,25409,Notebook 12 backend-specific fitting and prediction interval; excludes some orchestration overhead
+lstm,gdp_growth,linear_interpolation,15,180,10,epochs,13,33,30.749165596999774,537.10910811699955,25409,Notebook 12 backend-specific fitting and prediction interval; excludes some orchestration overhead
+lstm,inflation,annual,15,180,10,epochs,12,32,24.144682921999902,469.97579012899928,15521,Notebook 12 backend-specific fitting and prediction interval; excludes some orchestration overhead
+lstm,inflation,carry_forward,15,180,10,epochs,5,25,23.873344009999983,474.76124628700097,25409,Notebook 12 backend-specific fitting and prediction interval; excludes some orchestration overhead
+lstm,inflation,linear_interpolation,15,180,10,epochs,5,25,21.827164255000298,444.44192129500175,25409,Notebook 12 backend-specific fitting and prediction interval; excludes some orchestration overhead
+attention_lstm,gdp_growth,annual,15,180,10,epochs,31,51,19.531159108999418,317.83455704599976,9313,Notebook 12 backend-specific fitting and prediction interval; excludes some orchestration overhead
+attention_lstm,gdp_growth,carry_forward,15,180,10,epochs,4,24,25.885800613000015,492.20229440600122,29569,Notebook 12 backend-specific fitting and prediction interval; excludes some orchestration overhead
+attention_lstm,gdp_growth,linear_interpolation,15,180,10,epochs,4,24,26.882595767999987,457.68724804900114,29569,Notebook 12 backend-specific fitting and prediction interval; excludes some orchestration overhead
+attention_lstm,inflation,annual,15,180,10,epochs,18,38,21.004469322999967,437.34367324899904,57697,Notebook 12 backend-specific fitting and prediction interval; excludes some orchestration overhead
+attention_lstm,inflation,carry_forward,15,180,10,epochs,23,43,26.135264505999658,475.02345058399987,12833,Notebook 12 backend-specific fitting and prediction interval; excludes some orchestration overhead
+attention_lstm,inflation,linear_interpolation,15,180,10,epochs,22,42,25.122203382000407,476.39690567600064,12833,Notebook 12 backend-specific fitting and prediction interval; excludes some orchestration overhead

@@ -1,0 +1,10 @@
+scope,method,implementation_status,qualification
+Naive,Structural reproduction,implemented,latest eligible annual value and effective horizon
+ARIMA,Fixed-parameter filtering,implemented,no fitting or optimisation
+XGBoost,Interventional Tree SHAP,implemented,fitting-only background; signed group sums; structural absence flagged
+All learned models,Historical donor sensitivity,implemented with coverage restrictions,same-country annual anchors; regenerate recipient CF/LI; not permutation importance
+All learned models,Conventional PFI,omitted,same-country origin strata contain at most one sample; earlier-only nonidentity bijection impossible; see feasibility table
+XGBoost,Selective conventional PDP,no eligible grid,annual/CF terminal FDI and current account only; matched local support; LI excluded
+All learned models,Discrete donor response,implemented with coverage restrictions,terminal anchor change and forecast response; not a dependence curve
+Attention-LSTM,Relative temporal attention mass,implemented,fractional allocation of timestep mass; not feature attribution
+Ridge ensembles,Component decomposition and donor sensitivity,implemented with coverage restrictions,ARIMA target-history substitution excluded

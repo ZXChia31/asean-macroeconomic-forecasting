@@ -1,0 +1,61 @@
+target_year,target,group,n_original_candidates,n_selected,country_codes,lower,upper,status,selected_for_pdp
+2010,gdp_growth,fdi_inflows,10,6,"[""BRN"", ""IDN"", ""KHM"", ""MMR"", ""MYS"", ""THA""]",2.4881530188983398,2.9161148331306701,supported,False
+2010,gdp_growth,current_account,9,7,"[""KHM"", ""LAO"", ""MMR"", ""MYS"", ""PHL"", ""THA"", ""VNM""]",-178236964.93312699,-87877926.786301702,supported,False
+2010,inflation,fdi_inflows,10,6,"[""BRN"", ""IDN"", ""KHM"", ""MMR"", ""MYS"", ""THA""]",2.4881530188983398,2.9161148331306701,supported,False
+2010,inflation,current_account,9,7,"[""KHM"", ""LAO"", ""MMR"", ""MYS"", ""PHL"", ""THA"", ""VNM""]",-178236964.93312699,-87877926.786301702,supported,False
+2011,gdp_growth,fdi_inflows,10,7,"[""BRN"", ""KHM"", ""LAO"", ""MMR"", ""MYS"", ""THA"", ""VNM""]",3.39040363930871,3.62654271526088,supported,False
+2011,gdp_growth,current_account,9,6,"[""KHM"", ""LAO"", ""MMR"", ""PHL"", ""THA"", ""VNM""]",-178236964.93312699,-163741800,supported,False
+2011,inflation,fdi_inflows,10,7,"[""BRN"", ""KHM"", ""LAO"", ""MMR"", ""MYS"", ""THA"", ""VNM""]",3.39040363930871,3.62654271526088,supported,False
+2011,inflation,current_account,9,6,"[""KHM"", ""LAO"", ""MMR"", ""PHL"", ""THA"", ""VNM""]",-178236964.93312699,-163741800,supported,False
+2012,gdp_growth,fdi_inflows,10,6,"[""KHM"", ""LAO"", ""MMR"", ""MYS"", ""THA"", ""VNM""]",3.39040363930871,3.5175166973129,supported,False
+2012,gdp_growth,current_account,9,4,"[""IDN"", ""MMR"", ""PHL"", ""THA""]",285000000,1380740924.81006,supported,False
+2012,inflation,fdi_inflows,10,6,"[""KHM"", ""LAO"", ""MMR"", ""MYS"", ""THA"", ""VNM""]",3.39040363930871,3.5175166973129,supported,False
+2012,inflation,current_account,10,4,"[""BRN"", ""IDN"", ""PHL"", ""THA""]",2484083056.1994801,5229408432.0878601,supported,False
+2013,gdp_growth,fdi_inflows,10,6,"[""KHM"", ""LAO"", ""MMR"", ""MYS"", ""THA"", ""VNM""]",3.39040363930871,4.3395870807052797,supported,False
+2013,gdp_growth,current_account,10,5,"[""KHM"", ""LAO"", ""PHL"", ""THA"", ""VNM""]",-178236964.93312699,-163741800,supported,False
+2013,inflation,fdi_inflows,10,6,"[""KHM"", ""LAO"", ""MMR"", ""MYS"", ""THA"", ""VNM""]",3.39040363930871,4.3395870807052797,supported,False
+2013,inflation,current_account,10,5,"[""KHM"", ""LAO"", ""PHL"", ""THA"", ""VNM""]",-178236964.93312699,-163741800,supported,False
+2014,gdp_growth,fdi_inflows,10,7,"[""BRN"", ""IDN"", ""KHM"", ""LAO"", ""MMR"", ""MYS"", ""THA""]",2.2759022406562401,2.7330599982329802,supported,False
+2014,gdp_growth,current_account,10,4,"[""BRN"", ""IDN"", ""PHL"", ""THA""]",3977383595.3924499,6938901523.9105501,supported,False
+2014,inflation,fdi_inflows,10,7,"[""BRN"", ""IDN"", ""KHM"", ""LAO"", ""MMR"", ""MYS"", ""THA""]",2.2759022406562401,2.7330599982329802,supported,False
+2014,inflation,current_account,10,4,"[""BRN"", ""IDN"", ""PHL"", ""THA""]",3977383595.3924499,6938901523.9105501,supported,False
+2015,gdp_growth,fdi_inflows,10,7,"[""BRN"", ""KHM"", ""LAO"", ""MMR"", ""MYS"", ""THA"", ""VNM""]",3.39040363930871,3.5071007664697,supported,False
+2015,gdp_growth,current_account,10,4,"[""BRN"", ""IDN"", ""PHL"", ""THA""]",2882181878.8004599,6938901523.9105501,supported,False
+2015,inflation,fdi_inflows,10,7,"[""BRN"", ""KHM"", ""LAO"", ""MMR"", ""MYS"", ""THA"", ""VNM""]",3.39040363930871,3.5071007664697,supported,False
+2015,inflation,current_account,10,4,"[""BRN"", ""IDN"", ""PHL"", ""THA""]",2484083056.1994801,6938901523.9105501,supported,False
+2016,gdp_growth,fdi_inflows,10,6,"[""BRN"", ""IDN"", ""LAO"", ""MMR"", ""MYS"", ""THA""]",2.2207050256213701,2.7241978864670799,supported,False
+2016,gdp_growth,current_account,10,4,"[""BRN"", ""IDN"", ""PHL"", ""THA""]",3977383595.3924499,6938901523.9105501,supported,False
+2016,inflation,fdi_inflows,10,6,"[""BRN"", ""IDN"", ""LAO"", ""MMR"", ""MYS"", ""THA""]",2.2207050256213701,2.7241978864670799,supported,False
+2016,inflation,current_account,10,4,"[""BRN"", ""IDN"", ""PHL"", ""THA""]",3977383595.3924499,6938901523.9105501,supported,False
+2017,gdp_growth,fdi_inflows,10,6,"[""BRN"", ""LAO"", ""MMR"", ""MYS"", ""THA"", ""VNM""]",3.6160009043252201,4.3232092820917103,supported,False
+2017,gdp_growth,current_account,10,6,"[""IDN"", ""KHM"", ""LAO"", ""MMR"", ""THA"", ""VNM""]",-747901591.62223804,-741414916.56001997,supported,False
+2017,inflation,fdi_inflows,10,6,"[""BRN"", ""LAO"", ""MMR"", ""MYS"", ""THA"", ""VNM""]",3.6160009043252201,4.3232092820917103,supported,False
+2017,inflation,current_account,10,6,"[""IDN"", ""KHM"", ""LAO"", ""MMR"", ""THA"", ""VNM""]",-747901591.62223804,-741414916.56001997,supported,False
+2018,gdp_growth,fdi_inflows,10,6,"[""BRN"", ""LAO"", ""MMR"", ""MYS"", ""THA"", ""VNM""]",3.6160009043252201,4.3232092820917103,supported,False
+2018,gdp_growth,current_account,10,6,"[""IDN"", ""KHM"", ""LAO"", ""MMR"", ""THA"", ""VNM""]",-937932554.17732894,-741414916.56001997,supported,False
+2018,inflation,fdi_inflows,10,6,"[""BRN"", ""LAO"", ""MMR"", ""MYS"", ""THA"", ""VNM""]",3.6160009043252201,4.3232092820917103,supported,False
+2018,inflation,current_account,10,6,"[""IDN"", ""KHM"", ""LAO"", ""MMR"", ""THA"", ""VNM""]",-937932554.17732894,-741414916.56001997,supported,False
+2019,gdp_growth,fdi_inflows,9,5,"[""BRN"", ""MMR"", ""MYS"", ""THA"", ""VNM""]",3.94086189051961,4.3232092820917103,supported,False
+2019,gdp_growth,current_account,9,5,"[""IDN"", ""KHM"", ""MMR"", ""THA"", ""VNM""]",-1444104699.161,-980977704.33884096,supported,False
+2019,inflation,fdi_inflows,9,5,"[""BRN"", ""MMR"", ""MYS"", ""THA"", ""VNM""]",3.94086189051961,4.3232092820917103,supported,False
+2019,inflation,current_account,9,5,"[""IDN"", ""KHM"", ""MMR"", ""THA"", ""VNM""]",-1444104699.161,-980977704.33884096,supported,False
+2020,gdp_growth,fdi_inflows,9,5,"[""BRN"", ""MMR"", ""MYS"", ""THA"", ""VNM""]",3.94086189051961,4.2686466385403099,supported,False
+2020,gdp_growth,current_account,9,5,"[""IDN"", ""KHM"", ""MMR"", ""THA"", ""VNM""]",-1598447753.5005701,-1025873249.21647,supported,False
+2020,inflation,fdi_inflows,9,5,"[""BRN"", ""MMR"", ""MYS"", ""THA"", ""VNM""]",3.94086189051961,4.2686466385403099,supported,False
+2020,inflation,current_account,9,5,"[""IDN"", ""KHM"", ""MMR"", ""THA"", ""VNM""]",-1598447753.5005701,-1025873249.21647,supported,False
+2021,gdp_growth,fdi_inflows,9,5,"[""BRN"", ""MMR"", ""MYS"", ""THA"", ""VNM""]",3.94086189051961,4.3232092820917103,supported,False
+2021,gdp_growth,current_account,9,3,"[""BRN"", ""PHL"", ""VNM""]",2156649811.8586798,6430078160.7403402,supported,False
+2021,inflation,fdi_inflows,9,5,"[""BRN"", ""MMR"", ""MYS"", ""THA"", ""VNM""]",3.94086189051961,4.3232092820917103,supported,False
+2021,inflation,current_account,9,3,"[""BRN"", ""PHL"", ""VNM""]",2156649811.8586798,6430078160.7403402,supported,False
+2022,gdp_growth,fdi_inflows,8,5,"[""BRN"", ""IDN"", ""MYS"", ""PHL"", ""THA""]",0.85696300298596295,2.2759022406562401,supported,False
+2022,gdp_growth,current_account,8,3,"[""BRN"", ""PHL"", ""VNM""]",1984437361.8247001,5683735282.5215998,supported,False
+2022,inflation,fdi_inflows,8,5,"[""BRN"", ""IDN"", ""MYS"", ""PHL"", ""THA""]",0.85696300298596295,2.2759022406562401,supported,False
+2022,inflation,current_account,8,3,"[""BRN"", ""PHL"", ""VNM""]",1984437361.8247001,5683735282.5215998,supported,False
+2023,gdp_growth,fdi_inflows,8,5,"[""BRN"", ""IDN"", ""MYS"", ""PHL"", ""THA""]",1.32471179544033,2.30298429381592,supported,False
+2023,gdp_growth,current_account,8,4,"[""BRN"", ""PHL"", ""THA"", ""VNM""]",939946758.00900495,5683735282.5215998,supported,False
+2023,inflation,fdi_inflows,8,5,"[""BRN"", ""IDN"", ""MYS"", ""PHL"", ""THA""]",1.32471179544033,2.30298429381592,supported,False
+2023,inflation,current_account,8,4,"[""BRN"", ""PHL"", ""THA"", ""VNM""]",939946758.00900495,6430078160.7403402,supported,False
+2024,gdp_growth,fdi_inflows,8,4,"[""BRN"", ""MYS"", ""PHL"", ""THA""]",2.7711800791932402,3.1223877840489598,supported,True
+2024,gdp_growth,current_account,8,4,"[""BRN"", ""PHL"", ""THA"", ""VNM""]",3778236925.05165,6938901523.9105501,supported,True
+2024,inflation,fdi_inflows,8,4,"[""BRN"", ""MYS"", ""PHL"", ""THA""]",2.7711800791932402,3.1223877840489598,supported,True
+2024,inflation,current_account,8,4,"[""BRN"", ""PHL"", ""THA"", ""VNM""]",3778236925.05165,6938901523.9105501,supported,True

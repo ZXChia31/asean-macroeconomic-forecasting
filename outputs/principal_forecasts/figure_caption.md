@@ -1,0 +1,1 @@
+Figure 12.1. Valid country forecasts by annual target year, target and forecasting configuration, 2010–2024. Each cell has ten potential forecasts; counts are forecast availability, not error or observed-outcome coverage. CF = carry-forward; LI = linear interpolation. Naive persistence and ARIMA are annual-native.

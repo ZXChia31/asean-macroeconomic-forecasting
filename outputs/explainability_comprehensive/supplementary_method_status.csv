@@ -1,0 +1,7 @@
+scope,method,coverage,qualification
+naive / arima,univariate structural reproduction,all countries and targets,multivariate importance not applicable
+xgboost,channel SHAP and source-history donor sensitivity,all fitted forecasts for SHAP; audited donor support,"grouped attribution is descriptive, not causal"
+lstm / attention_lstm,source-history donor sensitivity,audited donor support,no separate engineered-channel SHAP; derived interactions jointly reconstructed
+attention_lstm,relative attention mass,all fitted forecasts,not feature importance
+three Ridge ensembles,"component decomposition, weighted XGBoost branch SHAP, end-to-end source-history donor sensitivity",all fitted forecasts for decomposition; audited donor support,branch SHAP is not full-ensemble SHAP
+PFI / PDP,original feasibility findings retained,see original publication,no new conventional PFI or PDP claimed
