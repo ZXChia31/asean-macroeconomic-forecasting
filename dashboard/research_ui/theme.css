@@ -206,3 +206,79 @@
 }
 
 /* END FYP2 CONSOLIDATED SIDEBAR */
+
+
+/* Final research-note readability and forecast presentation. */
+
+/* Improve explanatory captions throughout the main content.
+   Sidebar and navigation styling remain untouched. */
+
+[data-testid="stMainBlockContainer"]
+[data-testid="stCaptionContainer"],
+[data-testid="stMainBlockContainer"]
+[data-testid="stCaptionContainer"] p,
+[data-testid="stMainBlockContainer"]
+[data-testid="stCaptionContainer"] span {
+    color: #334155 !important;
+    opacity: 1 !important;
+    font-size: 0.9375rem !important;
+    line-height: 1.55 !important;
+}
+
+/* Integrated chart guide. */
+
+[data-testid="stMainBlockContainer"] .forecast-chart-note {
+    background: #F4F7FA;
+    border: 1px solid #DCE3EB;
+    border-radius: 7px;
+    padding: 0.75rem 0.9rem;
+    margin: 0;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+}
+
+/* Clear hierarchy for explanatory note headings. */
+
+[data-testid="stMainBlockContainer"] .forecast-note-title {
+    display: block;
+    color: #14243C !important;
+    opacity: 1 !important;
+    font-size: 0.9375rem !important;
+    font-weight: 650 !important;
+    line-height: 1.4;
+    margin: 0 0 0.3rem;
+}
+
+/* Readable explanatory sentences. */
+
+[data-testid="stMainBlockContainer"] .forecast-note-text {
+    color: #334155 !important;
+    opacity: 1 !important;
+    font-size: 0.9375rem !important;
+    font-weight: 400;
+    line-height: 1.55 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow-wrap: anywhere;
+}
+
+/* Consistent alignment beneath the annual results heading. */
+
+[data-testid="stMainBlockContainer"]
+.forecast-results-heading .forecast-scope-note {
+    padding: 0.45rem 0 0.3rem 0.65rem;
+    margin: 0;
+}
+
+/* Preserve readability on narrower screens. */
+
+@media (max-width: 768px) {
+    [data-testid="stMainBlockContainer"] .forecast-chart-note {
+        padding: 0.65rem 0.75rem;
+    }
+
+    [data-testid="stMainBlockContainer"]
+    .forecast-results-heading .forecast-scope-note {
+        padding-left: 0.65rem;
+    }
+}
