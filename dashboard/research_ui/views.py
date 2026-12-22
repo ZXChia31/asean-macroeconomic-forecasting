@@ -207,7 +207,7 @@ def performance_view(d,target):
 
 def temporal_view(d,target):
     with layout.panel('temporal_definitions','Temporal Representations of Annual Observations',kind='note'):
-        st.markdown('**Annual-engineered:** annual observations with engineered predictors. **Carry-forward:** annual anchors held on a weekly grid. **Linear interpolation:** weekly-grid values interpolated from eligible annual anchors.')
+        st.markdown('**Annual sequence:** ordered annual observations. **Carry-forward:** annual anchors held on a weekly grid. **Linear interpolation:** weekly-grid values interpolated from eligible annual anchors.')
         st.caption('The principal evaluation remains annual for all representations.')
     section('Matched Annual Forecasting Performance','Same observed annual outcomes, matched across carry-forward and linear interpolation.')
     q=filter_rows(d.table(PE,'paired_comparisons'),target=target,family='primary_li_minus_cf')
@@ -300,7 +300,7 @@ def explain_summary(d,target,m,r,g,p):
         cat=atlas_filter(d.table(XC,'shap_category_summary'),target,g,p,m,r).sort_values('mean_absolute_net_pp',ascending=False)
         table(cat,'shap_categories',['category','retained_forecasts','n_forecasts','mean_signed_pp','mean_absolute_net_pp','mean_absolute_position_mass_pp'],details='Attribution by feature category')
         st.caption('Category contributions are signed sums before absolute aggregation. Small net attribution may reflect cancellation across temporal positions.')
-    section('Structurally Coherent Historical Perturbation','Source histories are perturbed coherently, including dependent engineered channels. This is not conventional PFI and not a separate attribution to each engineered feature.')
+    section('Structurally Coherent Historical Perturbation','Source histories are perturbed coherently, including dependent interaction channels. This is not conventional PFI and not a separate attribution to each interaction feature.')
     ds=atlas_filter(d.table(XC,'donor_sensitivity_geographical'),target,g,p,m,r)
     outcome=picker(['forecast_response','observed_loss'],'Sensitivity outcome','donor_outcome',lambda x:x.replace('_',' ').capitalize())
     basis=picker(['all_eligible_indicators_matched','indicator_matched'],'Support basis','donor_basis',lambda x:'Common eligible-indicator support' if x.startswith('all_') else 'Indicator-specific matched support')
@@ -381,7 +381,7 @@ def pdp_view(d,target,representation):
 
 def fitted_view(d,target,m,r):
     if m in ('naive','arima'):
-        st.write('The statistical systems use univariate target history. Multivariate engineered channels do not apply.');return
+        st.write('The statistical models use univariate target history. Multivariate input channels do not apply.');return
     y=picker(YEARS,'Fitted forecast target year','feature_year')
     if m.startswith('xgboost+'):
         q=filter_rows(d.table(XC,'ensemble_feature_provenance'),ensemble=m,target=target,representation=r,target_year=y)
@@ -393,7 +393,7 @@ def fitted_view(d,target,m,r):
 
 def methodology(d,target):
     section('Chronological Evaluation Protocol')
-    st.markdown('**Principal evaluation.** Three expanding-window development folds (2003–2008), followed by 15 annual rolling-origin evaluation years (2010–2024). The study compares annual-engineered, carry-forward and linear-interpolation representations using a common annual target and historically eligible reference years. Naive and ARIMA operate on univariate annual histories.')
+    st.markdown('**Principal evaluation.** Three expanding-window development folds (2003–2008), followed by 15 annual rolling-origin evaluation years (2010–2024). The study compares annual sequence, carry-forward and linear-interpolation representations using a common annual target and historically eligible reference years. Naive and ARIMA operate on univariate annual histories.')
     section('Evaluation Metrics and Research Limitations')
     st.markdown('**Interpretation.** The study uses year-balanced RMSE, MAE, MAPE and weighted R². Income groups are fixed retrospective FY2026 classifications, not historical income transitions. Model architecture and information sets differ; the evidence does not isolate architecture alone. Paired loss differences and leave-one-year-out sensitivity are descriptive.')
     section('Architecture-Appropriate Explainability')
