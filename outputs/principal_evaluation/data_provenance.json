@@ -1,10 +1,10 @@
 {
   "schema": "FYP2_PRINCIPAL_EVALUATION",
-  "evaluation_id": "4c82a08cddbb5e2efcf5269396f6debf37e5d7b227ced006263cb0ef32e234aa",
-  "revision": "principal_evaluation_v2_registry_reconciled",
-  "principal_run_id": "944395d5da85a8021765e8e67e7f7ee3364b8db6896f02d329398ec0ba963657",
-  "principal_manifest_sha256": "802381abf2888d307ac2ba72674f207ac755c4b78a2354b483b111bb06ac7d54",
-  "notebook_source_sha256": "ffa95ccd9095e0a6a44eb17facb74a30ce69307f174df371bd7e81c54e72d8ea",
+  "evaluation_id": "aa1aa3dbd8b8ee5ba49d8b9e4cd39011d51b5e0970987f4d61616bd79c113cbd",
+  "revision": "principal_evaluation_v2",
+  "principal_run_id": "a36716cd2d692164b9ade43da645c78f667d92354773546ae0445a2799adaee2",
+  "principal_manifest_sha256": "7cd6e0ccfb9b155942f13a1b9358a7fae7fed4afaa7dbd3ed729e6e538ed49e0",
+  "notebook_source_sha256": "52276d57f5a505e2077a6ba69fc0fc78fb25f7d9db5c5d7d0d500fe7052ddc7c",
   "protocol_sha256": "079d894b48d745a31723bb0aa22d7c6eb42b824a0a4bc38aaee549dc7e0de8db",
   "inference": {
     "mode": "descriptive_only",
@@ -18,7 +18,7 @@
     "pandas": "3.0.3",
     "matplotlib": "3.10.9"
   },
-  "created_utc": "2026-12-17T10:12:04.639644+00:00",
+  "created_utc": "2026-12-23T12:04:09.949522+00:00",
   "notebook_path": "notebooks/13_principal_evaluation.ipynb",
   "source_sha256": "f59d1d3ddef0153cf0e21efeabcce62f6109059ae968c7928761a90cab50fce7",
   "policy": "reference_year_constrained_retrospective",
@@ -62,18 +62,18 @@
   "files": {
     "common_support_membership.csv": "7391468cc68306da6817cc34c460fa6fef5aa16d17a4a9ec8bc5bb2163d0270f",
     "comparison_protocol.csv": "177eae924f462099c9e8a6a19aaf939462c0fe5873a641c68fce4c26b875449d",
-    "configuration_metrics.csv": "b9e23e1626c17f091ca9dbe879585417498154d9980edb111e03793f9418cf91",
-    "figure_13_01_common_support_rmse.pdf": "684453195507eb96d61b6a8ad9951dbaa73ca0921dfaa0bf3a01a8106acfbddb",
-    "figure_13_01_common_support_rmse.png": "54414cf27037356125f7ff04897b1c58851779a87b0b4ececc4082e998583605",
-    "figure_13_02_annual_li_cf_loss.pdf": "309721a8fc3d6821e6dfad34fbb29e8214fa62a3f1d81c3a047d64995e912ece",
-    "figure_13_02_annual_li_cf_loss.png": "b86103de0f3c2b23b59c43c44c09e5c94936bc69cf83ad2e40eaafa13306deab",
+    "configuration_metrics.csv": "096b4a9d5d242b0c3abb69f7048431752afda32b7ab6b07bac6b43e13799c21e",
+    "figure_13_01_common_support_rmse.pdf": "eb50a74628198b28a0eb266526f3c79aa86e45169a898fb9e48de7a158e60937",
+    "figure_13_01_common_support_rmse.png": "2a38674ccde5142487c05c701bdb6e67e4b5dfd876d068ea8e2f9139eaf631b6",
+    "figure_13_02_annual_li_cf_loss.pdf": "8ff5979aecadb0ddf374dbcc259c1b1cf54f4d4c9781e7562acedf02e1d732bf",
+    "figure_13_02_annual_li_cf_loss.png": "b56aef1fb0a2e90848a1a4c22fe9ffd0a2338222ad94585e57663d1a1bd76502",
     "figure_captions.md": "26b483c81eb6ede564ee71b02f4d7a651a9e8b0cb19d6fb1e4b9dc1e8ee4b1cb",
     "learned_fit_complexity.csv": "343184a29cca1bc9729239b4cb3cc884799dd567627ac8437d6d1ef92ff228c4",
-    "leave_one_year_out.csv": "5516ed97ef8fa59c0e8566aa100aacb64e52bdce7999ee852cc105e83fc5cb7b",
+    "leave_one_year_out.csv": "a737fd73d63f30ee5deaaeaa9046bcf4e5a854037ec7316ad4d918a0eea94705",
     "missing_observed_outcomes.csv": "dd6fb6b7f079667f02729f8db65a01d18ce5b2b7e5bf29975f2478cca5e3cb43",
-    "paired_annual_losses.csv": "3fed8dd0b31fdeaae595bad0bb61efd28a516cd2227509cdc670d517fa293a2a",
-    "paired_comparisons.csv": "b0091c45a6630e5a56d18ea8935d66a87f8b8e994ad2c2e392f3683f6939d5c5",
-    "paired_support_membership.csv": "03ae7e1c4c0023b08c8193cb8f4c6ed3693a6293949af6036dd59e9603012b83",
-    "scored_forecasts.csv": "5b10d39932b93ebd484db34cfe1435ec8396a2823546b9e8f413b805c89722f7"
+    "paired_annual_losses.csv": "aeeba2767ec6f04aecbb4d1aa471d42814fe56a0784ca6a04ec8c5a3c4cd3ff0",
+    "paired_comparisons.csv": "9539c692268ba62dd594886dc111a7c093fd5e04c5542e48b2a96a032045fcf5",
+    "paired_support_membership.csv": "d497632766d8de2a0389a38685b2925411e2c985519248e30137b0dd3c430256",
+    "scored_forecasts.csv": "08711c799417a53a64a6acb8259c214e0e94a31fa7e66f9fe7065f7893e5b763"
   }
 }

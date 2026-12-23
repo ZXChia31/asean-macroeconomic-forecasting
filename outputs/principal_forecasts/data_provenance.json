@@ -1,14 +1,14 @@
 {
   "schema": "FYP2_PRINCIPAL_ROLLING_ORIGIN",
   "implementation_revision": "principal_rolling_origin_v1",
-  "run_id": "944395d5da85a8021765e8e67e7f7ee3364b8db6896f02d329398ec0ba963657",
+  "run_id": "a36716cd2d692164b9ade43da645c78f667d92354773546ae0445a2799adaee2",
   "source_sha256": "f59d1d3ddef0153cf0e21efeabcce62f6109059ae968c7928761a90cab50fce7",
   "policy": "reference_year_constrained_retrospective",
-  "created_utc": "2026-12-17T09:06:13.772279+00:00",
+  "created_utc": "2026-12-23T10:03:45.228887+00:00",
   "notebook_path": "notebooks/12_principal_rolling_origin.ipynb",
-  "notebook_source_sha256": "8c3150d7527c5812574822925d86d58dbbc5b985cdd1f57b87de31f51e803f6d",
-  "ridge_manifest_sha256": "39c1423a23c6cf74a4b946d6b56f66d4712a7ec96d3dc447e702eb468fb3a680",
-  "ridge_notebook_source_sha256": "674747614285ffe97c959732ba94d0ebfa9a17cbc3110ce8561aebf531014953",
+  "notebook_source_sha256": "c5269a7b3fd7b6ad27d48ddaf0544d3875a231e4439b8b8462e0450a34fa3ab0",
+  "ridge_manifest_sha256": "86db1b83b0a330ce286f5197431e68f2da723672f63e61d7b041c818c31aacf8",
+  "ridge_notebook_source_sha256": "b8eed822213dde778fd2d428e19e37fc84b241ce1e4c614f5d4fd70f1dc343f8",
   "historical_publication_availability_verified": false,
   "principal_target_years": [
     2010,
@@ -29,6 +29,13 @@
     "arima",
     "attention_lstm"
   ],
+  "learned_training": {
+    "fits": 270,
+    "reused": 270,
+    "source_runs": [
+      "944395d5da85a8021765e8e67e7f7ee3364b8db6896f02d329398ec0ba963657"
+    ]
+  },
   "principal_configurations_per_target": 20,
   "forecast_slots": 6000,
   "runtime": {
@@ -53,8 +60,12 @@
       "xgboost": "3.2.0",
       "cupy-cuda12x": "14.2.0"
     },
-    "gpu_identity": "NVIDIA GeForce GTX 1650, GPU-a65bcd40-da53-22ee-2730-da4daaf3c12d, 610.91",
+    "gpu_identity": "NVIDIA GeForce GTX 1650, 610.91",
     "packages": [
+      [
+        "Jinja2",
+        "3.1.6"
+      ],
       [
         "Mako",
         "1.4.3"
@@ -84,6 +95,14 @@
         "1.20.1"
       ],
       [
+        "altair",
+        "6.4.0"
+      ],
+      [
+        "anyio",
+        "4.16.0"
+      ],
+      [
         "asttokens",
         "3.0.2"
       ],
@@ -92,12 +111,20 @@
         "1.6.3"
       ],
       [
+        "attrs",
+        "26.1.0"
+      ],
+      [
         "certifi",
         "2026.11.20"
       ],
       [
         "charset-normalizer",
         "3.5.3"
+      ],
+      [
+        "click",
+        "8.5.1"
       ],
       [
         "cloudpickle",
@@ -156,6 +183,10 @@
         "1.86.0"
       ],
       [
+        "h11",
+        "0.16.0"
+      ],
+      [
         "h5py",
         "3.14.0"
       ],
@@ -176,12 +207,24 @@
         "1.2.0"
       ],
       [
+        "itsdangerous",
+        "2.2.0"
+      ],
+      [
         "jedi",
         "0.20.1"
       ],
       [
         "joblib",
         "1.6.0"
+      ],
+      [
+        "jsonschema",
+        "4.26.0"
+      ],
+      [
+        "jsonschema-specifications",
+        "2025.9.1"
       ],
       [
         "jupyter_client",
@@ -352,6 +395,14 @@
         "0.2.4"
       ],
       [
+        "pyarrow",
+        "26.0.1"
+      ],
+      [
+        "pydeck",
+        "0.9.4"
+      ],
+      [
         "pyparsing",
         "3.3.3"
       ],
@@ -360,8 +411,16 @@
         "4.0.0"
       ],
       [
+        "python-multipart",
+        "0.0.36"
+      ],
+      [
         "pyzmq",
         "27.3.0"
+      ],
+      [
+        "referencing",
+        "0.37.0"
       ],
       [
         "requests",
@@ -370,6 +429,10 @@
       [
         "rich",
         "15.0.0"
+      ],
+      [
+        "rpds-py",
+        "2026.9.1"
       ],
       [
         "scikit-learn",
@@ -384,16 +447,32 @@
         "84.2.1"
       ],
       [
+        "shap",
+        "0.54.1"
+      ],
+      [
         "six",
         "1.17.0"
+      ],
+      [
+        "slicer",
+        "0.0.8"
       ],
       [
         "stack-data",
         "0.6.3"
       ],
       [
+        "starlette",
+        "1.10.0"
+      ],
+      [
         "statsmodels",
         "0.14.6"
+      ],
+      [
+        "streamlit",
+        "1.68.0"
       ],
       [
         "tensorflow",
@@ -432,8 +511,20 @@
         "2.8.0"
       ],
       [
+        "uvicorn",
+        "0.58.0"
+      ],
+      [
+        "watchdog",
+        "7.1.1"
+      ],
+      [
         "wcwidth",
         "0.9.6"
+      ],
+      [
+        "websockets",
+        "17.4"
       ],
       [
         "wheel",
@@ -455,44 +546,43 @@
     }
   },
   "worker_hashes": {
-    "statistical": "b343e2b21d478adac88d0115c83aafc6101f369f816523980ad399104282db17",
+    "statistical": "9ae3994eb23df3898c9fa70263d33ca6d93084be627d8baa11800d26ea02800f",
     "xgboost": "5d9616b30165801e04903ff8a24ca270def6d727fdd26f5541b2e5ca1b355c2f",
     "lstm": "2ae0e870ab92774f42613f37b9080c452e53fb12e948d0534acf9ba68600d388",
     "attention_lstm": "95e95b6afde14f22b2c4b3c3bc3571ae329d471671b32bd00ce02f5c88bccccf"
   },
-  "methodological_reconciliation": "Targeted manuscript reconciliation of sequence-aligned XGBoost remains required before publication.",
   "upstream_files": {
-    "outputs/stacked_ensemble/data_provenance.json": "39c1423a23c6cf74a4b946d6b56f66d4712a7ec96d3dc447e702eb468fb3a680",
-    "outputs/stacked_ensemble/base_publication_provenance.csv": "88ee7dc03920ce46e4b2ba3a8446bf5a859f8b1ac93626a04bb118206e6e356d",
-    "outputs/stacked_ensemble/figure_11_01_regularisation.pdf": "055b8fcd508591b5f5f729dd177bcfcadb4fe1057a09823dfece7e9613fe063a",
-    "outputs/stacked_ensemble/figure_11_01_regularisation.png": "b91b9b2966406d0ab85f8f63be014e8631588e9af906dba2035b51dec647bdd7",
-    "outputs/stacked_ensemble/figure_11_02_matched_rmse.pdf": "5bf5ffae884542dbc36d8ced83d489eaaf3dee0805d8aee514afe569cb481bc3",
+    "outputs/stacked_ensemble/data_provenance.json": "86db1b83b0a330ce286f5197431e68f2da723672f63e61d7b041c818c31aacf8",
+    "outputs/stacked_ensemble/base_publication_provenance.csv": "ded4cb304ad6cd7af90cbdc64575ca610fb2b06dc40f4bca5e47a4e6ad3ff8e3",
+    "outputs/stacked_ensemble/figure_11_01_regularisation.pdf": "a7b787f63a7613e62c4a4700e7d0466a7b8ec15c348ce71979bf1bf09c7bb9e0",
+    "outputs/stacked_ensemble/figure_11_01_regularisation.png": "c42707d51c6b9e357fe5ffe7bbf2adc15d91751f46254c216f0d4817b7f29753",
+    "outputs/stacked_ensemble/figure_11_02_matched_rmse.pdf": "b21c470ce1eb2981b8fead82d88b75af484735eb84a46abc4b1ab576b76d7969",
     "outputs/stacked_ensemble/figure_11_02_matched_rmse.png": "f6743f85dc4aa175ae8097e5dc7d02ada7c2b039cb5a5818301d0a0613f91683",
-    "outputs/stacked_ensemble/figure_11_03_weekly_loss_difference.pdf": "0e0d266fefd63476e2788b3bab8a08e2570d343523d9909a0e1b9a5f151e3506",
-    "outputs/stacked_ensemble/figure_11_03_weekly_loss_difference.png": "e333f42e1d2d43f82a933e94fb95ff39136ad6be6581d9e9f6b71a1814ac4402",
+    "outputs/stacked_ensemble/figure_11_03_weekly_loss_difference.pdf": "765ad2c7006b7918cc790f5204ceb7c585845f30abdd80e9c019dc43951f24f7",
+    "outputs/stacked_ensemble/figure_11_03_weekly_loss_difference.png": "4872417e18f5d8f23485336a45d78cf14666ab87d19c89532b314f9a342926d7",
     "outputs/stacked_ensemble/figure_captions.md": "f1b1979c3eecfc4ba4370b86f1cb2b8de203364f7ee4cd38bcf9e9cccb38165a",
-    "outputs/stacked_ensemble/ridge_fit_index.csv": "92d8d60ba900a83bbfb1f2b2dee2609ae4297d1906e2ae5256b51116524a042f",
+    "outputs/stacked_ensemble/ridge_fit_index.csv": "6ee0c9dee85eda9457d3a6ab8143d1a2fcfbd059a7a67e0abffed00d84880452",
     "outputs/stacked_ensemble/ridge_fit_membership.csv": "019e63f256cf9685e2d130e30ae3fc952dc94e314a791dec1543fcf0f7a6cded",
     "outputs/stacked_ensemble/ridge_fold_support.csv": "bf0fe4fbd91988a447d2af0fad3e55f8c6d645ff5581ffb440a44a2aa426c19b",
-    "outputs/stacked_ensemble/ridge_historical_availability.csv": "81df915a0d28a8efd1686e74a67d6f7f76cbfc478a0a13b37a8d9dd98cf8e083",
-    "outputs/stacked_ensemble/ridge_meta_dataset.csv": "f42cb62cc3c65042ac44cc1d39135ac05bcc52367c889f09ba56cbb35c5ab08b",
-    "outputs/stacked_ensemble/ridge_regularisation_candidates.csv": "89ba12591453bfd647db85b1d3a906e0969a8905a4d6873180724c398c229b28",
-    "outputs/stacked_ensemble/ridge_regularisation_selections.csv": "9ef00c439793067f62b44f82a6c13dd4bb3efc80371b864377cb8ce9ff280d9e",
-    "outputs/stacked_ensemble/ridge_selected_development_annual_losses.csv": "81aaa7aac475151ca5f4de1e3e5080dac862792a7ff8718c9eb21fac096512cf",
-    "outputs/stacked_ensemble/ridge_selected_development_metrics.csv": "b8cf0ce7403b32ea4b591f7b16fdceb8e0efba370171a7c9ac1b007df8f7e18c",
-    "outputs/stacked_ensemble/ridge_selected_development_predictions.csv": "72330718a282a50c869913299373396dae4836d3ae6d37029823c3fb09e4deca",
-    "outputs/stacked_ensemble/ridge_selected_weekly_paired_losses.csv": "ff6ec8f9f447fcf9ec9196b02080a9b77305561d30050ce51424f0d44b2fa233",
-    "outputs/stacked_ensemble/ridge_validation_predictions.csv": "bd8105b04c5813d958376e529cdc4a6f71f25c50a7310f8d2ff46ae56dc5b1d7",
-    "outputs/statistical_models/data_provenance.json": "70890c71d03783031232cebc730ed42b5c155e11b18778631c4a44dd3e96b8da",
+    "outputs/stacked_ensemble/ridge_historical_availability.csv": "44c9a82ffe971a5c3042e7eb29bc818f7fb0836884251b421a2e5d9b0755c45a",
+    "outputs/stacked_ensemble/ridge_meta_dataset.csv": "7efdd535231b8b018631105a721fe625c2e57242074eb673bfc2c7a712e62533",
+    "outputs/stacked_ensemble/ridge_regularisation_candidates.csv": "d19606e1a31a79de871d1df17ca9f308f84990fda104300a0a203b50f3a340ef",
+    "outputs/stacked_ensemble/ridge_regularisation_selections.csv": "40b2b9ae34b625b4234db7399daf3e36771cd5943ad6612eba0811861ed15c4f",
+    "outputs/stacked_ensemble/ridge_selected_development_annual_losses.csv": "bfc9830181b5e6b9f4e2302106a636910860a615b09b469c6ee4673106bb361a",
+    "outputs/stacked_ensemble/ridge_selected_development_metrics.csv": "338761d99259b4cf57f48497ac2ef620bf6d478314ec2ed64c04942d80bddece",
+    "outputs/stacked_ensemble/ridge_selected_development_predictions.csv": "9b38ffc38b5b62b245af11db4867c7e80d0c96610f2ba45360f2dea087b57f66",
+    "outputs/stacked_ensemble/ridge_selected_weekly_paired_losses.csv": "960a1207d6a821a9c56fb85baa360d182722c97d5b0f8215564d252a2a1e9b9a",
+    "outputs/stacked_ensemble/ridge_validation_predictions.csv": "c69bf172d9f9a26c2f31f42920fba4c96ed30ffab831e5abf2739383bff0aaad",
+    "outputs/statistical_models/data_provenance.json": "421b036d8d1d0662ba2f3de64558127c851874b28e189136c03416cd7d07d374",
     "outputs/xgboost/data_provenance.json": "a418eb6e68e9ad29d077297ff6021b96328cdae8b7aeb901c638d9c69721f293",
     "outputs/lstm/data_provenance.json": "653041ce3c24426b2ea574f19d29c6ef4ac577763347b27e7e30d3e77d7bf344",
     "outputs/attention_lstm/data_provenance.json": "3675a82800a89cd9dff1437e2cf5056d3059d42dfb3078f2c0f0a13efddfae76",
     "data/processed/annual/data_provenance.json": "ed58223b1c2dc2bdeb664d556d129f5037e4a757d922e9a0a96f184a76fbddfd",
     "data/processed/annual/annual_targets.csv": "eb0e9def826a7426a558143fc7d7eab441326032cece2124af36c0b015bdfed9",
-    "outputs/statistical_models/historical_base_forecasts.csv": "63c53991fb92852851ea4dca04e80fff9fe43a822b1fc8dbffde2439e0adb4c5",
-    "outputs/statistical_models/historical_baseline_forecasts.csv": "3ff7c2ed0ec5c447315e6c6de772846d4d1db81d6bb01f7627883872502b8e25",
-    "outputs/statistical_models/arima_candidate_estimates.csv": "33e4ad8c6c864e70b2e8596fb089f5addf7bb137e64982931b86762ab1b5b42d",
-    "outputs/statistical_models/arima_differencing_decisions.csv": "ab1a408215f955575cb3e4a539243f731f7c1f8f7e60009507c9dcf343a18fba",
+    "outputs/statistical_models/historical_base_forecasts.csv": "080f176d556637b3e5a2caf90883c9d77e962f8225a9e17a3f94b1655a5440b1",
+    "outputs/statistical_models/historical_baseline_forecasts.csv": "297aab45d22d86b5b6cbcd40ef7bac9c92f4b6250421c1e37ac47f49870afad7",
+    "outputs/statistical_models/arima_candidate_estimates.csv": "b873c5c3b8d8c692460fcf1222df439de79ee8eb46fea337f7b94dcb7521f81b",
+    "outputs/statistical_models/arima_differencing_decisions.csv": "1743e74e9e8df5e12adbc71ca6c64c1ea8e97f42c4b5cda8ecd08b5b19ec0041",
     "outputs/xgboost/historical_base_forecasts.csv": "c45d9f6f4f271830375cd4a843f4d409a98602caf77ae1d7e165da679daf6e45",
     "outputs/xgboost/forecast_register.csv": "fab89bf791c9f707c0a60bfce8774fbe345356c84b6c0b59e43e7b44fb383aa5",
     "outputs/xgboost/model_index.csv": "36c1fb9def33813c30861cbe30434fdec855982d49b8e985a52a75297b199ce7",
@@ -553,9 +643,9 @@
     "data/raw/wdi/api_snapshot/wdi_indicator_availability.csv": "fda6c97bc02017a60d6badaf70d92dcc4a0c8d64619e636c23257c5b8145bd58",
     "data/raw/wdi/api_snapshot/wdi_indicator_metadata.csv": "ae9e836dccbe0835d3cc0e85e3015bf8d803132be58b06bfda50a4bc05824968",
     "data/raw/wdi/api_snapshot/wdi_metadata_responses.json": "6db913df190dfa6a970f758ab2c33de53a949bb383a3b23bf04907dcb3500792",
-    "outputs/statistical_models/development_baseline_metrics.csv": "7db83814676d6d7feb6ce253d81bad5caa6e2316509a63fe23b40f74a2ab78b2",
-    "outputs/statistical_models/development_matched_predictions.csv": "76460ec5dcb14c7c9763185a960746d04d7b55f8cc2842d9ffa76ef0ae35c3f4",
-    "outputs/statistical_models/development_predictions.csv": "fc165e7b274d184f8f54df30c07167132b7e03a0fbd557150850f51ca62d81ab",
+    "outputs/statistical_models/development_baseline_metrics.csv": "a37d2d15abd9ff1016e8ee964338f9938a1f5510bd5b342baa9a007ccbff3059",
+    "outputs/statistical_models/development_matched_predictions.csv": "d42a0d8a61f26be8f9971a93f746e066414d192cb8d55e3e65c08ca4852b317e",
+    "outputs/statistical_models/development_predictions.csv": "98febf950fed9f10e6d3259b5b1584771415a16bd9d493209d619725a67c8873",
     "outputs/xgboost/comparability_metrics.csv": "e2f7aeab6435085aa0b88bef46fe51e8d890142985dbba2bff53bd92c4af9ae3",
     "outputs/xgboost/comparability_predictions.csv": "fa163a93f5d81d0047afae79eccd1e0fdbbbb937c501220aaf5a1fe6abdcb013",
     "outputs/xgboost/cuda_preflight_diagnostics.csv": "970254b9f411ad6980f4d1a1e43528e5345c28adbec6a5bb499d82bca2b471a7",
@@ -1214,8 +1304,8 @@
   },
   "files": {
     "annual_forecast_coverage.csv": "f118378036f17a19ca79cb3500a90708441d7f0b3a4358ba19423f629411df55",
-    "arima_candidate_estimates.csv": "fc426574df114eb37fdbab7092228abfdab725bca5ad040f769eb3768becde43",
-    "arima_differencing_decisions.csv": "73e3f428359eba91d9c46132a414ae2fb5943609aab51d458f8c564eec2c082d",
+    "arima_candidate_estimates.csv": "8b499d1539862e74b79df61b0590568610529b02197d3927b5e9c15ad078be4c",
+    "arima_differencing_decisions.csv": "bb11e8aa8a25ae4aecd9e6ddb669bba66a4c8e0b6074985912b9470cc99f0a7d",
     "artifacts/attention_lstm_2010_gdp_growth_annual/attention.npz": "d881f6c0e3cef4d769f2968b42ff9b0c7c6e0a994f9a9b39747ea2bc4b2a1741",
     "artifacts/attention_lstm_2010_gdp_growth_annual/model.keras": "feb991d1411ba27fcbbb3f84122bd689863a89b9cbb2a283339a103600425f82",
     "artifacts/attention_lstm_2010_gdp_growth_annual/preprocessing.csv": "a73c982c367ab133bbd43558cb8bc651701083fc878e235ad75b79f5d427aec1",
@@ -2116,17 +2206,17 @@
     "artifacts/xgboost_2024_inflation_linear_interpolation/model.ubj": "05a6fd4e0c0f821b3927adfc637f6127681dad65b39b70bed772f9378d96b660",
     "artifacts/xgboost_2024_inflation_linear_interpolation/preprocessing.csv": "e7ff3b50845b67e2adc4fbaed8b26aa24f7c39c7b00eab8a0f56a5fc47860868",
     "artifacts/xgboost_2024_inflation_linear_interpolation/training_history.csv": "fca75669731b46cd109105abed0637c70414d043e3d3a87264cf822ce3da2248",
-    "checkpoint_task_index.csv": "519d0df4771ba2a581800e60e99fe36a5696a33fadcf54d89cb92116c0388823",
-    "figure_12_01_forecast_coverage.pdf": "1865fdb54327b98273f474cf0cb5559c2e25821eb0192f44f6dc153ed0a95b02",
+    "checkpoint_task_index.csv": "d9f8901a1419b7fc639f2abaf5eb572827c4efad0ba5b942b94e5c54f71a2bd0",
+    "figure_12_01_forecast_coverage.pdf": "b65289757861002913073ae1df8fd048ee0370792a1670e9be87ab2de252a39f",
     "figure_12_01_forecast_coverage.png": "df2f75495503ed95d6d17e3e1edde19fe000d9e39f7ef53fbed25f57fbfebda9",
     "figure_caption.md": "4129007199e248f20eb69b260ebfe108831b9527f60f242743f4190341db2849",
     "forecast_coverage.csv": "2532360a1b608dd24857fbac1556f72884b6ada756de023c2ad79e0b4539fcc3",
     "frozen_learned_configurations.csv": "cb491804bbfb5d6ee9fcbe9ab5d38a4b48faded1abd81124c99204cd9281919a",
     "learned_model_index.csv": "63b6c879cdddd03aa8138cb11bd729ba04cfb2c1f7c4bf669f6c76a8a44bd757",
-    "principal_forecasts.csv": "dd0af925a13864ae3dc02c1b60227546127ea91639113ea6e3cc49b846d8e602",
-    "ridge_contributions.csv": "916682f35c9c4cc098663af1a0396a0d3e45e900c75d5eeb21e0bedbe8ec5b6d",
-    "ridge_fit_index.csv": "4f1938443ff160f71015f9caca2d12f8a7b8f6bc7d006c8a4c1d145da954b62e",
-    "ridge_fit_membership.csv": "a1c2f1c439e1e37602f5cb88785f73068f1f3ab33f3646cc2a9b8a63ea36f5a8",
-    "ridge_regularisation_selections.csv": "b042390e94e20867f4b76c00ca44122855bae6edfcd95b1e973a96ce84598ff3"
+    "principal_forecasts.csv": "8f1eadf36dda422b54df53e91f42ac06734e87a0a21ebaab04d1f1154569fdc0",
+    "ridge_contributions.csv": "a27b4ac8d4798158bba57aa0957bd0930f5beb2eaa9d426511e0989195cc490c",
+    "ridge_fit_index.csv": "bfb69d0552a08bcf4d9a44a9f63a92aa38b0481cc1e9f7dbf464980a19e66d97",
+    "ridge_fit_membership.csv": "8998db5f5a5292b22bf9c7c6f2bd080c122319b1de5170b390a917379953aba8",
+    "ridge_regularisation_selections.csv": "25cfcb68175931010a6225ce903a2703e5e3d7e626b122c43f5443e4a36ae70c"
   }
 }

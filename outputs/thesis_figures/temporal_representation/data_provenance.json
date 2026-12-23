@@ -1,15 +1,15 @@
 {
   "schema": "FYP2_THESIS_TEMPORAL_FIGURES",
   "inputs": {
-    "evaluation_manifest_sha256": "5ecba49e4c26fd8060bd3de485686785ac3c5f85c15fe614a6a98809a3c7d0d8",
-    "diagnostic_manifest_sha256": "aed11eaed4589f106126c55e498c4a5ec96ae533489f372aac8c04c2f7e5baa6",
-    "notebook14_full_source_sha256": "ea4fecc42ba1a159f157603e97a7dfc703f0669e7dbfe978d687dc12c7872d33"
+    "evaluation_manifest_sha256": "55136172b662bf328fa9fb09f53c613ee308ea1851027c62d78d23cd3a4d8168",
+    "diagnostic_manifest_sha256": "6f3e4975fc0f2a76115c721126b8586ae91a286c386bd4d36a09316e9c9aa5c1",
+    "notebook14_source_sha256": "99a4f301d6d08b2452e366298df3bfde3ae2805a2ee85913e3d26d30285dde41"
   },
   "files": {
-    "annual_forecast_rmse_three_representations.pdf": "24a9c52ee21277bf542c8b48c3d3f2601b6d85c06feb38eb0d1f9eb8126b52bb",
-    "annual_forecast_rmse_three_representations.png": "b47d7b97bef84eab13ef503acef73672a47418db02784d053a2edcdb477a6612",
+    "annual_forecast_rmse_three_representations.pdf": "077a81d5e746c6cebdcc3a44486e8d19a9d69a8c17af412fb0becb75587f4244",
+    "annual_forecast_rmse_three_representations.png": "46daae7c81b2cd0f8b0da805d0cd30cbbd06917e6085939ffcc835a2216168ed",
     "figure_captions.md": "7a81dd37eb07e8610b111ee51e6592b3fe0aacd144efb1fe134be46b36b73214",
-    "temporal_persistence_by_country.pdf": "25146b1a6dc71d4f41efe50132eec00aca26d09b70df3371b6e9b9a4224bb143",
+    "temporal_persistence_by_country.pdf": "58677a41321c4cf05ebbc204c8df8b467e5ffe315296c71eb173d8938b926c00",
     "temporal_persistence_by_country.png": "d9c8aa17e75bdfdbc0162ca28a2e7e95a6a9e7e88eeb37f1b43db6b049fa092f"
   }
 }

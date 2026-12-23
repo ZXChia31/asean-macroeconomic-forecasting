@@ -1,4 +1,4 @@
-"""Canonical FYP2 Streamlit dashboard. Original fitted research core is unchanged."""
+"""Streamlit dashboard for the published forecasting results. It never runs or trains a model."""
 import logging
 from pathlib import Path
 import streamlit as st

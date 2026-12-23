@@ -1,23 +1,26 @@
-"""Read-only access to the accepted FYP2 publications, on disk or in evidence ZIP."""
+"""Read-only access to the published research results.
+
+The checksums below identify the one set of results that the dashboard may display.
+"""
 from __future__ import annotations
 import hashlib, io, json, zipfile, csv
 from pathlib import Path
 import pandas as pd
 
 PINS={
- 'principal_forecasts':'802381abf2888d307ac2ba72674f207ac755c4b78a2354b483b111bb06ac7d54',
- 'principal_evaluation':'5ecba49e4c26fd8060bd3de485686785ac3c5f85c15fe614a6a98809a3c7d0d8',
- 'imf_benchmarking':'b4cf9a1ce256e468337cf303f09f4c13bd26ac176fa2b0efbdbe2070d330a7f8',
- 'explainability':'72ec571812d634928861d2acd6d2fc635ba534cc506a9e2fcad1d0a944ecc61d',
- 'explainability_classic':'958b025ed04d79786776d878ae025ca739d63cfb84401f40b9bdda3f1cedbc63',
- 'explainability_comprehensive':'e9bbc7377e7e47cd497f1bc33a8d53d869e6a1103bf966c442ae10ba8f7d8b12',
- 'temporal_reconstruction_diagnostic':'aed11eaed4589f106126c55e498c4a5ec96ae533489f372aac8c04c2f7e5baa6',
- 'thesis_figures/temporal_representation':'d9e5cbc51f7c6c7b77d63bde797f9f17f919b630ef57a08cb7bf6defcae39841',
+ 'principal_forecasts':'7cd6e0ccfb9b155942f13a1b9358a7fae7fed4afaa7dbd3ed729e6e538ed49e0',
+ 'principal_evaluation':'55136172b662bf328fa9fb09f53c613ee308ea1851027c62d78d23cd3a4d8168',
+ 'imf_benchmarking':'59bec513e6dc612d88aeca72c2e3f903d3e2fbc1ebde4ea8238308ab14f28c93',
+ 'explainability':'451f1b7654bbbda8d2687b438c3e3fcf58d494332397aaf3f905678eb46f3ddb',
+ 'explainability_classic':'07229510ea28f1398bf3b06636d21c1d5cb8891218238a3b6ca851aa8328922f',
+ 'explainability_comprehensive':'b588ba6185e910206994d5467e934d6aa162ecfa61e67d1722d7a93b5b87e43b',
+ 'temporal_reconstruction_diagnostic':'6f3e4975fc0f2a76115c721126b8586ae91a286c386bd4d36a09316e9c9aa5c1',
+ 'thesis_figures/temporal_representation':'4323d72391d007a54e8a9eb26d4f79c02d33dfb49fcf577cd68927aa6b6484aa',
 }
-RUN='944395d5da85a8021765e8e67e7f7ee3364b8db6896f02d329398ec0ba963657'
-EVAL='4c82a08cddbb5e2efcf5269396f6debf37e5d7b227ced006263cb0ef32e234aa'
-DIAG='d5e73dc2bdcd772c229ec5508484a41574bef9a3dfc93256213b93f4bd0ea552'
-BENCH='644af04869c9248383e8426155e5595a9e2eb4986f5351f26a1d51a743ffdc0b'
+RUN='a36716cd2d692164b9ade43da645c78f667d92354773546ae0445a2799adaee2'
+EVAL='aa1aa3dbd8b8ee5ba49d8b9e4cd39011d51b5e0970987f4d61616bd79c113cbd'
+DIAG='d2021f87db9d864a74e753c71a0e8f5499cde0c3fa0846ad907bd98fe8cb9de0'
+BENCH='a6ab1bc941108ab43fec6933299ffb87ae1b94934131b8e16760273b54bb5efa'
 RTOL,ATOL=1e-5,1e-6
 
 def require(ok,message):

@@ -67,7 +67,6 @@ class ResearchData:
             # Thorough forecast lineage and observed-outcome verification.
             self.forecasts,self.learned_index,_,self.scored=checked_forecasts(e)
             self.manifest,self.reproduction=self._read_preparation(e)
-        self.live_reason=self._live_reason()
         require(initial==self.signature(),'Evidence changed during validation; retry with stable files')
         self.verified_signature=initial
     @classmethod
@@ -128,7 +127,5 @@ class ResearchData:
         np.testing.assert_array_equal(j.absolute_difference_pp,(j.reproduced_prediction-j.prediction).abs())
         require(float(j.absolute_difference_pp.max())==m['max_absolute_difference_pp'],'Maximum difference mismatch')
         return m,t
-    def _live_reason(self):
-        return 'Archive-only research dashboard. Model execution is not supported.'
     def audit(self):
         with Evidence(self.source) as e:return audit_archived(e)

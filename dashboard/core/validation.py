@@ -1,4 +1,4 @@
-"""Dashboard boundary numerical and identity checks using accepted publications."""
+"""Dashboard boundary numerical and identity checks for the published results."""
 import json
 import numpy as np
 import pandas as pd

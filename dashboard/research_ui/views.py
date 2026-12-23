@@ -8,6 +8,10 @@ from . import charts, layout
 import logging
 from core.evidence import RTOL,ATOL
 
+CATEGORY_NAMES={'original_indicator':'Original indicator','engineered_interaction':'Derived interaction','engineered_calendar':'Calendar feature','country_encoding':'Country indicator','structural_mask':'Validity mask'}
+def category_name(x):
+    return CATEGORY_NAMES.get(x,str(x).replace('_',' ').capitalize())
+
 def table(q,key,cols=None,rename=None,details=None):
     q=q if cols is None else q.loc[:,cols]
     headers={
@@ -22,10 +26,15 @@ def table(q,key,cols=None,rename=None,details=None):
         'rmse_difference_pp':'RMSE difference (pp)','research_rmse_pp':'Research RMSE (pp)','imf_rmse_pp':'IMF RMSE (pp)',
         'mean_difference':'Mean loss difference (pp²)','potential_forecasts':'Potential forecasts',
         'relative_position_quartile':'Relative position quartile','weight':'Attention mass','uniform_mass':'Uniform reference mass',
-        'representation':'Temporal representation','model':'Forecasting model','n':'Observations','n_years':'Years','n_countries':'Economies',
+        'representation':'Temporal representation','model':'Forecasting model','system':'Forecasting model','loo_sign_reversal':'Leave-one-year-out sign reversal','ensemble':'Stacked ensemble',
+        'change_from_latest_pp':'Change from latest value (pp)','abs_change_from_latest_pp':'Absolute change from latest value (pp)','n':'Observations','n_years':'Years','n_countries':'Economies',
     }
     shown=q.rename(columns={c:(rename or {}).get(c,headers.get(c,c.replace('_',' ').capitalize())) for c in q.columns})
-    # CSV preserves exact numbers rather than rounding the underlying evidence.
+    if 'category' in q: shown['Feature category']=q.category.map(category_name)
+    names={'model':{**LABELS,'imf_weo':'IMF WEO'},'ensemble':LABELS,'representation':REP,'target':TNAMES}
+    for c,labels in names.items():
+        if c in q: shown[(rename or {}).get(c,headers.get(c,c.capitalize()))]=q[c].map(labels).fillna(q[c])
+    # The CSV download keeps the exact published values.
     def render():
         st.dataframe(shown,hide_index=True,width="stretch")
         st.download_button('Download CSV',lambda:q.to_csv(index=False).encode('utf-8'),file_name=key+'.csv',mime='text/csv',key='csv_'+key,on_click='ignore')
@@ -96,7 +105,7 @@ def overview(d,target):
     with layout.panel('overview_temporal'):
         matched=filter_rows(d.table(PE,'paired_comparisons'),target=target,family='primary_li_minus_cf')
         lower=int((matched.mean_difference<0).sum())
-        st.write(f'For {TNAMES[target].lower()}, linear interpolation has lower mean squared loss than carry-forward in {lower} of {len(matched)} paired model comparisons. This is descriptive, not a significance test.')
+        st.write(f'For {TNAMES[target] if target=="gdp_growth" else TNAMES[target].lower()}, linear interpolation has lower mean squared loss than carry-forward in {lower} of {len(matched)} paired model comparisons. This is descriptive, not a significance test.')
         st.caption('Reconstruction changes temporal dependence without adding observed weekly economic information.')
         layout.link('Examine temporal-representation sensitivity','temporal','overview_temporal_link')
     section('Forecasting Performance by Temporal Representation','Five lowest-RMSE configurations and the two annual-native baselines. Full rankings are available in Comparative Forecast Evaluation.')
@@ -253,6 +262,10 @@ def imf_view(d,target):
     with st.expander('Benchmark inclusion and exclusions'):
         table(filter_rows(d.table(IM,'benchmark_coverage'),target=target),'imf_coverage')
 
+def method_status(d):
+    q=d.table(XC,'supplementary_method_status')
+    return q.assign(qualification=q.qualification.str.replace('engineered-channel','derived-channel',regex=False))
+
 def explain_view(d,target):
     with layout.panel('explain_filters','Explanation Configuration',kind='filter'):
         model,rep=choose_config('xai_config')
@@ -275,8 +288,9 @@ def explain_view(d,target):
     else:
         st.caption('Selective PDP is available only for the supported 2024 XGBoost annual and carry-forward cohorts.')
     with st.expander('Explainability Method Feasibility'):
+        st.caption('The strict check found no range of indicator values that enough economies shared, so no region-wide partial dependence is reported ("no eligible grid"). The partial dependence charts use only the economies whose 2024 ranges overlap.')
         table(d.table(XC,'original_method_status'),'original_method_status')
-        table(d.table(XC,'supplementary_method_status'),'supplementary_method_status')
+        table(method_status(d),'supplementary_method_status')
     with st.expander('Fitted feature provenance'):
         fitted_view(d,target,model,rep)
 
@@ -291,7 +305,7 @@ def explain_summary(d,target,m,r,g,p):
         section('Architecture-Appropriate SHAP Attribution' if not ensemble else 'Weighted XGBoost Branch SHAP','Signed net contribution aggregates positions before taking absolute values. Not a causal effect.' if not ensemble else 'Only the weighted XGBoost branch, not a full-ensemble attribution.')
         f='ridge_xgboost_branch_shap_summary' if ensemble else 'shap_channel_summary'
         z=atlas_filter(d.table(XC,f),target,g,p,m,r)
-        kind=picker(['All channels',*z.category.unique()], 'Feature category','xai_category',lambda x:x.replace('_',' ').capitalize())
+        kind=picker(['All channels',*z.category.unique()], 'Feature category','xai_category',lambda x:x if x=='All channels' else category_name(x))
         if kind!='All channels':z=z.loc[z.category.eq(kind)]
         z=z.sort_values('rank_absolute_net',na_position='last')
         v=z.loc[z.retained_forecasts.gt(0)].head(12)
@@ -398,7 +412,7 @@ def methodology(d,target):
     st.markdown('**Interpretation.** The study uses year-balanced RMSE, MAE, MAPE and weighted R². Income groups are fixed retrospective FY2026 classifications, not historical income transitions. Model architecture and information sets differ; the evidence does not isolate architecture alone. Paired loss differences and leave-one-year-out sensitivity are descriptive.')
     section('Architecture-Appropriate Explainability')
     st.markdown('**Explainability.** Tree SHAP, coherent historical donor sensitivity, selective partial dependence and model-specific diagnostics. Conventional PFI and unrestricted PDP are not claimed where support is inadequate. Attribution and sensitivity are not causality.')
-    table(d.table(XC,'supplementary_method_status'),'method_coverage')
+    table(method_status(d),'method_coverage')
     section('Research Evidence and Verification')
     st.write('The dashboard provides interactive access to verified archived research results. It does not execute forecasting models, reproduce predictions on demand, acquire real-time economic data or retrain models.')
     st.write('Displayed research evidence is authenticated against the original publication manifests.')

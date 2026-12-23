@@ -13,7 +13,6 @@ def session_evidence(state):
     # Fail closed: discard stale evidence and chart bytes before validation.
     state.pop('_verified_evidence',None)
     state.pop('_screen_chart_cache',None)
-    state.pop('_live_result',None)
     d=ResearchData(*settings)
     state['_verified_evidence']=(settings,d,d.verified_signature)
     return d

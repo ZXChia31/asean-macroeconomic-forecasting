@@ -259,7 +259,7 @@ look-up table. The actual p-value is greater than the p-value returned.
 KHM:inflation:2021,KHM,inflation,2021,2020,2019,principal,2019,2,25,25,annual_native,1,0,conservative_d0_insufficient_validation,2008,1,334.38388255797759,26,157.26709711969625,4.4780523672563453,3.1175067748693834e-05,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
 look-up table. The actual p-value is greater than the p-value returned.
 "
-KHM:inflation:2022,KHM,inflation,2022,2021,2020,principal,2020,2,26,26,annual_native,0,0,conservative_d0_insufficient_validation,2008,1,398.43329810406414,26,26.564927116031843,-11.826995375172988,0.00051825736114878226,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
+KHM:inflation:2022,KHM,inflation,2022,2021,2020,principal,2020,2,26,26,annual_native,0,0,conservative_d0_insufficient_validation,2008,1,398.43329810406414,25,164.45655726442726,4.4192612356871646,0.00051825736114878226,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
 look-up table. The actual p-value is greater than the p-value returned.
 "
 KHM:inflation:2022,KHM,inflation,2022,2021,2020,principal,2020,2,26,26,annual_native,1,0,conservative_d0_insufficient_validation,2008,1,334.38388255797759,26,162.56754387443772,4.4192447704277242,1.722981089251885e-05,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
@@ -429,63 +429,63 @@ IDN:inflation:2024,IDN,inflation,2024,2023,2022,principal,2022,2,33,33,annual_na
 IDN:inflation:2024,IDN,inflation,2024,2023,2022,principal,2022,2,33,33,annual_native,1,0,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,23.419170558761945,26,241.88386712354867,4.1637021456926426,2.1563666712865023e-09,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
 look-up table. The actual p-value is greater than the p-value returned.
 "
-LAO:gdp_growth:2010,LAO,gdp_growth,2010,2009,2008,principal,2008,2,19,19,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,7.9453957358541958,25,64.598481047000888,6.5147595521190063,0.026513081886621756,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
+LAO:gdp_growth:2010,LAO,gdp_growth,2010,2009,2008,principal,2008,2,19,19,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.8131931796092211,25,64.598481047000888,6.5147595521190063,0.026513081886621756,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
 look-up table. The actual p-value is greater than the p-value returned.
 "
 LAO:gdp_growth:2010,LAO,gdp_growth,2010,2009,2008,principal,2008,2,19,19,annual_native,1,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.813168358252681,26,64.163281762828973,7.465866743690099,7.0825908403988916e-11,0.041666666666666644,
-LAO:gdp_growth:2011,LAO,gdp_growth,2011,2010,2009,principal,2009,2,20,20,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,7.9453957358541958,26,67.379065552866521,6.5641103201259803,0.023922633533127867,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
+LAO:gdp_growth:2011,LAO,gdp_growth,2011,2010,2009,principal,2009,2,20,20,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.8131931796092211,26,67.379065552866521,6.5641103201259803,0.023922633533127867,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
 look-up table. The actual p-value is greater than the p-value returned.
 "
 LAO:gdp_growth:2011,LAO,gdp_growth,2011,2010,2009,principal,2009,2,20,20,annual_native,1,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.813168358252681,26,66.350883563741206,7.4762060681637292,1.9302905562593811e-11,0.041666666666666879,
-LAO:gdp_growth:2012,LAO,gdp_growth,2012,2011,2010,principal,2010,2,21,21,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,7.9453957358541958,26,72.135596481171731,6.657576758091273,0.048836738191226289,0.050142817466991091,
+LAO:gdp_growth:2012,LAO,gdp_growth,2012,2011,2010,principal,2010,2,21,21,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.8131931796092211,26,72.135596481171731,6.657576758091273,0.048836738191226289,0.050142817466991091,
 LAO:gdp_growth:2012,LAO,gdp_growth,2012,2011,2010,principal,2010,2,21,21,annual_native,1,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.813168358252681,26,69.231712572257209,7.8940747707749166,5.5577584291065937e-12,0.041666666666666845,
-LAO:gdp_growth:2013,LAO,gdp_growth,2013,2012,2011,principal,2011,2,22,22,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,7.9453957358541958,26,75.563306265038847,6.720352936370638,0.045084248268476165,0.034469922468774637,
+LAO:gdp_growth:2013,LAO,gdp_growth,2013,2012,2011,principal,2011,2,22,22,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.8131931796092211,26,75.563306265038847,6.720352936370638,0.045084248268476165,0.034469922468774637,
 LAO:gdp_growth:2013,LAO,gdp_growth,2013,2012,2011,principal,2011,2,22,22,annual_native,1,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.813168358252681,26,71.383073956010534,7.9522745753608204,7.5813156460772882e-13,0.041666666666666491,
-LAO:gdp_growth:2014,LAO,gdp_growth,2014,2013,2012,principal,2012,2,23,23,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,7.9453957358541958,26,78.084712979301528,6.9760170215217059,0.34776495746267655,0.045421718580995883,
+LAO:gdp_growth:2014,LAO,gdp_growth,2014,2013,2012,principal,2012,2,23,23,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.8131931796092211,26,78.084712979301528,6.9760170215217059,0.34776495746267655,0.045421718580995883,
 LAO:gdp_growth:2014,LAO,gdp_growth,2014,2013,2012,principal,2012,2,23,23,annual_native,1,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.813168358252681,26,73.481542207340553,7.9800089122444904,2.5999424769773554e-13,0.041666666666666297,
-LAO:gdp_growth:2015,LAO,gdp_growth,2015,2014,2013,principal,2013,2,24,24,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,7.9453957358541958,26,80.511324638850127,7.0443325720469021,0.33489677521149241,0.049668381162058704,
+LAO:gdp_growth:2015,LAO,gdp_growth,2015,2014,2013,principal,2013,2,24,24,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.8131931796092211,26,80.511324638850127,7.0443325720469021,0.33489677521149241,0.049668381162058704,
 LAO:gdp_growth:2015,LAO,gdp_growth,2015,2014,2013,principal,2013,2,24,24,annual_native,1,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.813168358252681,26,75.478840854482243,8.2496874037440602,7.6216311480735235e-14,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
 look-up table. The actual p-value is greater than the p-value returned.
 "
-LAO:gdp_growth:2016,LAO,gdp_growth,2016,2015,2014,principal,2014,2,25,25,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,7.9453957358541958,26,82.544998817430297,6.9996302572105131,0.27437134816215264,0.045913810488569011,
+LAO:gdp_growth:2016,LAO,gdp_growth,2016,2015,2014,principal,2014,2,25,25,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.8131931796092211,26,82.544998817430297,6.9996302572105131,0.27437134816215264,0.045913810488569011,
 LAO:gdp_growth:2016,LAO,gdp_growth,2016,2015,2014,principal,2014,2,25,25,annual_native,1,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.813168358252681,26,77.515274345367473,8.2647803577103929,3.2555200657963551e-14,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
 look-up table. The actual p-value is greater than the p-value returned.
 "
-LAO:gdp_growth:2017,LAO,gdp_growth,2017,2016,2015,principal,2015,2,26,26,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,7.9453957358541958,26,84.489103040013589,6.9478285420038688,0.21651494738939353,0.045516387915636607,
+LAO:gdp_growth:2017,LAO,gdp_growth,2017,2016,2015,principal,2015,2,26,26,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.8131931796092211,26,84.489103040013589,6.9478285420038688,0.21651494738939353,0.045516387915636607,
 LAO:gdp_growth:2017,LAO,gdp_growth,2017,2016,2015,principal,2015,2,26,26,annual_native,1,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.813168358252681,26,79.940975624299924,7.6433589485435478,1.8507145626755506e-14,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
 look-up table. The actual p-value is greater than the p-value returned.
 "
-LAO:gdp_growth:2018,LAO,gdp_growth,2018,2017,2016,principal,2016,2,27,27,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,7.9453957358541958,26,86.392696624362159,6.9049923437659038,0.18257520597806676,0.047761331410701546,
+LAO:gdp_growth:2018,LAO,gdp_growth,2018,2017,2016,principal,2016,2,27,27,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.8131931796092211,26,86.392696624362159,6.9049923437659038,0.18257520597806676,0.047761331410701546,
 LAO:gdp_growth:2018,LAO,gdp_growth,2018,2017,2016,principal,2016,2,27,27,annual_native,1,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.813168358252681,25,82.2296689435682,7.4093798336346293,8.4727543193282773e-15,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
 look-up table. The actual p-value is greater than the p-value returned.
 "
-LAO:gdp_growth:2019,LAO,gdp_growth,2019,2018,2017,principal,2017,2,28,28,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,7.9453957358541958,26,88.264878644662133,6.8805178003478087,0.16179227978442456,0.052730732742664169,
+LAO:gdp_growth:2019,LAO,gdp_growth,2019,2018,2017,principal,2017,2,28,28,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.8131931796092211,26,88.264878644662133,6.8805178003478087,0.16179227978442456,0.052730732742664169,
 LAO:gdp_growth:2019,LAO,gdp_growth,2019,2018,2017,principal,2017,2,28,28,annual_native,1,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.813168358252681,26,84.394147720976136,7.2009314885683589,3.2392985222731412e-15,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
 look-up table. The actual p-value is greater than the p-value returned.
 "
-LAO:gdp_growth:2020,LAO,gdp_growth,2020,2019,2018,principal,2018,2,29,29,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,7.9453957358541958,26,90.482888469785237,6.7411186581587952,0.15275276278103711,0.075104458810034358,
+LAO:gdp_growth:2020,LAO,gdp_growth,2020,2019,2018,principal,2018,2,29,29,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.8131931796092211,26,90.482888469785237,6.7411186581587952,0.15275276278103711,0.075104458810034358,
 LAO:gdp_growth:2020,LAO,gdp_growth,2020,2019,2018,principal,2018,2,29,29,annual_native,1,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.813168358252681,26,87.104706067533144,6.7847630701673625,2.2454744293244658e-15,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
 look-up table. The actual p-value is greater than the p-value returned.
 "
-LAO:gdp_growth:2021,LAO,gdp_growth,2021,2020,2019,principal,2019,2,30,30,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,7.9453957358541958,26,93.230364954328408,6.086318711177122,0.18895093314883626,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
+LAO:gdp_growth:2021,LAO,gdp_growth,2021,2020,2019,principal,2019,2,30,30,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.8131931796092211,26,93.230364954328408,6.086318711177122,0.18895093314883626,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
 look-up table. The actual p-value is greater than the p-value returned.
 "
 LAO:gdp_growth:2021,LAO,gdp_growth,2021,2020,2019,principal,2019,2,30,30,annual_native,1,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.813168358252681,26,90.353685731936963,5.6552449413123043,4.1327534450004719e-15,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
 look-up table. The actual p-value is greater than the p-value returned.
 "
-LAO:gdp_growth:2022,LAO,gdp_growth,2022,2021,2020,principal,2020,2,31,31,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,7.9453957358541958,26,116.38754701038661,4.2878383747135995,0.53810252521853441,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
+LAO:gdp_growth:2022,LAO,gdp_growth,2022,2021,2020,principal,2020,2,31,31,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.8131931796092211,26,116.38754701038661,4.2878383747135995,0.53810252521853441,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
 look-up table. The actual p-value is greater than the p-value returned.
 "
 LAO:gdp_growth:2022,LAO,gdp_growth,2022,2021,2020,principal,2020,2,31,31,annual_native,1,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.813168358252681,26,110.97166073470264,1.6798216159666375,5.6817648359249318e-08,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
 look-up table. The actual p-value is greater than the p-value returned.
 "
-LAO:gdp_growth:2023,LAO,gdp_growth,2023,2022,2021,principal,2021,2,32,32,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,7.9453957358541958,26,118.89060846269324,4.85705814738726,0.22751822598250593,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
+LAO:gdp_growth:2023,LAO,gdp_growth,2023,2022,2021,principal,2021,2,32,32,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.8131931796092211,26,118.89060846269324,4.85705814738726,0.22751822598250593,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
 look-up table. The actual p-value is greater than the p-value returned.
 "
 LAO:gdp_growth:2023,LAO,gdp_growth,2023,2022,2021,principal,2021,2,32,32,annual_native,1,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.813168358252681,26,113.48777960047207,2.043709120692871,2.1547789936206883e-12,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
 look-up table. The actual p-value is greater than the p-value returned.
 "
-LAO:gdp_growth:2024,LAO,gdp_growth,2024,2023,2022,principal,2022,2,33,33,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,7.9453957358541958,26,122.02438932154224,4.6310299011759026,0.26295052223371546,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
+LAO:gdp_growth:2024,LAO,gdp_growth,2024,2023,2022,principal,2022,2,33,33,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.8131931796092211,26,122.02438932154224,4.6310299011759026,0.26295052223371546,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
 look-up table. The actual p-value is greater than the p-value returned.
 "
 LAO:gdp_growth:2024,LAO,gdp_growth,2024,2023,2022,principal,2022,2,33,33,annual_native,1,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,1.813168358252681,26,116.44331202076424,2.6657927063506679,9.023565691665597e-13,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
@@ -691,7 +691,7 @@ MMR:gdp_growth:2012,MMR,gdp_growth,2012,2011,2010,principal,2010,2,21,21,annual_
 MMR:gdp_growth:2012,MMR,gdp_growth,2012,2011,2010,principal,2010,2,21,21,annual_native,1,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,10.840426702653636,26,102.61709849932122,9.8513449778873916,4.333510478422569e-09,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
 look-up table. The actual p-value is greater than the p-value returned.
 "
-MMR:gdp_growth:2013,MMR,gdp_growth,2013,2012,2011,principal,2011,2,22,22,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,16.879678751812886,26,17.600000000000001,-210735074810455,0.18807211918485939,0.045307309600186869,
+MMR:gdp_growth:2013,MMR,gdp_growth,2013,2012,2011,principal,2011,2,22,22,annual_native,0,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,16.879678751812886,25,116.42551264416764,6.9839562466905942,0.18807211918485939,0.045307309600186869,
 MMR:gdp_growth:2013,MMR,gdp_growth,2013,2012,2011,principal,2011,2,22,22,annual_native,1,1,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,10.840426702653636,26,108.89174129221119,6.5256178932984064,6.0942677100060596e-08,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
 look-up table. The actual p-value is greater than the p-value returned.
 "
@@ -1205,7 +1205,7 @@ THA:inflation:2020,THA,inflation,2020,2019,2018,principal,2018,2,29,29,annual_na
 THA:inflation:2020,THA,inflation,2020,2019,2018,principal,2018,2,29,29,annual_native,1,0,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,3.5452957762332216,26,123.67196274669176,0.46246255058502128,1.1792306149035403e-13,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
 look-up table. The actual p-value is greater than the p-value returned.
 "
-THA:inflation:2021,THA,inflation,2021,2020,2019,principal,2019,2,30,30,annual_native,0,0,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,2.4573388253467217,26,12.5,0,0.22523750942436788,0.029248978709367247,
+THA:inflation:2021,THA,inflation,2021,2020,2019,principal,2019,2,30,30,annual_native,0,0,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,2.4573388253467217,25,134.72667468605647,2.5531262359357449,0.22523750942436788,0.029248978709367247,
 THA:inflation:2021,THA,inflation,2021,2020,2019,principal,2019,2,30,30,annual_native,1,0,matched_prior_development_MSE,2003;2004;2005;2006;2007;2008,6,3.5452957762332216,26,126.69649253366677,0.31025941493401893,4.1982594260787723e-14,0.10000000000000001,"InterpolationWarning: The test statistic is outside of the range of p-values available in the
 look-up table. The actual p-value is greater than the p-value returned.
 "

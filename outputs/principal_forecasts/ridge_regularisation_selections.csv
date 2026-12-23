@@ -1,13 +1,13 @@
-ensemble,target,selection_group,source_disposition,alpha,year_balanced_mse,year_balanced_rmse,validation_years,validation_rows,status,reason,principal_use_permitted
-xgboost+lstm,gdp_growth,annual,match,10,11.78337823321062,3.4326925631653382,2007;2008,20,development_selected,minimum_matched_year_balanced_mse,True
-xgboost+lstm,gdp_growth,weekly_shared,match,10,12.922529421551399,3.5947919858527837,2007;2008,40,development_selected,minimum_matched_year_balanced_mse,True
-xgboost+lstm,inflation,annual,match,0.01,79.173543213536377,8.897951630208853,2007;2008,20,development_selected,minimum_matched_year_balanced_mse,True
-xgboost+lstm,inflation,weekly_shared,match,0.01,79.028057043329852,8.8897726092026588,2007;2008,40,development_selected,minimum_matched_year_balanced_mse,True
-xgboost+arima,gdp_growth,annual,not recorded by Notebook 07,10,12.728755762471149,3.5677381858078023,2007;2008,20,development_selected,minimum_matched_year_balanced_mse,True
-xgboost+arima,gdp_growth,weekly_shared,not recorded by Notebook 07,10,12.811195735324816,3.579273073589778,2007;2008,40,development_selected,minimum_matched_year_balanced_mse,True
-xgboost+arima,inflation,annual,not recorded by Notebook 07,0.01,58.943559871914985,7.6774709294086545,2007;2008,17,development_selected,minimum_matched_year_balanced_mse,True
-xgboost+arima,inflation,weekly_shared,not recorded by Notebook 07,0.01,58.511369874663295,7.6492725062363478,2007;2008,34,development_selected,minimum_matched_year_balanced_mse,True
-xgboost+attention_lstm,gdp_growth,annual,match,10,13.108883533782425,3.6206192196615241,2007;2008,20,development_selected,minimum_matched_year_balanced_mse,True
-xgboost+attention_lstm,gdp_growth,weekly_shared,match,10,12.189113783342748,3.4912911341426036,2007;2008,40,development_selected,minimum_matched_year_balanced_mse,True
-xgboost+attention_lstm,inflation,annual,match,10,94.516492028162133,9.7219592690034524,2007;2008,20,development_selected,minimum_matched_year_balanced_mse,True
-xgboost+attention_lstm,inflation,weekly_shared,match,0.01,90.014967634385727,9.4876218113068642,2007;2008,40,development_selected,minimum_matched_year_balanced_mse,True
+ensemble,target,selection_group,alpha,year_balanced_mse,year_balanced_rmse,validation_years,validation_rows,status,reason,principal_use_permitted
+xgboost+lstm,gdp_growth,annual,10,11.78337823321062,3.4326925631653382,2007;2008,20,development_selected,minimum_matched_year_balanced_mse,True
+xgboost+lstm,gdp_growth,weekly_shared,10,12.922529421551399,3.5947919858527837,2007;2008,40,development_selected,minimum_matched_year_balanced_mse,True
+xgboost+lstm,inflation,annual,0.01,79.173543213536377,8.897951630208853,2007;2008,20,development_selected,minimum_matched_year_balanced_mse,True
+xgboost+lstm,inflation,weekly_shared,0.01,79.028057043329852,8.8897726092026588,2007;2008,40,development_selected,minimum_matched_year_balanced_mse,True
+xgboost+arima,gdp_growth,annual,10,12.728754709309701,3.5677380382126853,2007;2008,20,development_selected,minimum_matched_year_balanced_mse,True
+xgboost+arima,gdp_growth,weekly_shared,10,12.81119505586198,3.5792729786734596,2007;2008,40,development_selected,minimum_matched_year_balanced_mse,True
+xgboost+arima,inflation,annual,0.01,58.943559871914985,7.6774709294086545,2007;2008,17,development_selected,minimum_matched_year_balanced_mse,True
+xgboost+arima,inflation,weekly_shared,0.01,58.511369874663295,7.6492725062363478,2007;2008,34,development_selected,minimum_matched_year_balanced_mse,True
+xgboost+attention_lstm,gdp_growth,annual,10,13.108883533782425,3.6206192196615241,2007;2008,20,development_selected,minimum_matched_year_balanced_mse,True
+xgboost+attention_lstm,gdp_growth,weekly_shared,10,12.189113783342748,3.4912911341426036,2007;2008,40,development_selected,minimum_matched_year_balanced_mse,True
+xgboost+attention_lstm,inflation,annual,10,94.516492028162133,9.7219592690034524,2007;2008,20,development_selected,minimum_matched_year_balanced_mse,True
+xgboost+attention_lstm,inflation,weekly_shared,0.01,90.014967634385727,9.4876218113068642,2007;2008,40,development_selected,minimum_matched_year_balanced_mse,True
