@@ -5,7 +5,7 @@ import streamlit as st
 from .data import CONFIGS, LABELS, REP, COUNTRIES, YEARS
 
 # Persistent, non-widget keys survive when a page's widgets are removed.
-RESEARCH_TITLE = "Multi-Paradigm Explainable AI for Forecasting GDP Growth and Inflation Across ASEAN Economies"
+RESEARCH_TITLE = "Multi-Paradigm Explainable AI Models for Forecasting GDP Growth and Inflation in ASEAN Economies"
 PAGES = {
  'overview':('Research Overview','Annual GDP growth and inflation across the historical ASEAN-10 economies.'),
  'forecast':('GDP Growth and Inflation Forecasting','Country-level annual forecasts, 2010–2024.'),
